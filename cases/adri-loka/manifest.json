@@ -1,0 +1,266 @@
+{
+  "slug": "adri-loka",
+  "source": "live",
+  "locales": {
+    "en": {
+      "url": "https://shereif10.github.io/Adri-Loka/",
+      "title": "ADRI & LOKA — Barbershop",
+      "desktop": {
+        "full": [
+          {
+            "src": "/respect-website/cases/adri-loka/desktop/en-full-01.webp",
+            "avif": "/respect-website/cases/adri-loka/desktop/en-full-01.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/adri-loka/desktop/en-full-02.webp",
+            "avif": "/respect-website/cases/adri-loka/desktop/en-full-02.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/adri-loka/desktop/en-full-03.webp",
+            "avif": "/respect-website/cases/adri-loka/desktop/en-full-03.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/adri-loka/desktop/en-full-04.webp",
+            "avif": "/respect-website/cases/adri-loka/desktop/en-full-04.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/adri-loka/desktop/en-full-05.webp",
+            "avif": "/respect-website/cases/adri-loka/desktop/en-full-05.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/adri-loka/desktop/en-full-06.webp",
+            "avif": "/respect-website/cases/adri-loka/desktop/en-full-06.avif",
+            "width": 1440,
+            "height": 2995
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/adri-loka/desktop/en-section-1.webp",
+            "avif": "/respect-website/cases/adri-loka/desktop/en-section-1.avif",
+            "width": 1440,
+            "height": 1428
+          },
+          {
+            "src": "/respect-website/cases/adri-loka/desktop/en-section-2.webp",
+            "avif": "/respect-website/cases/adri-loka/desktop/en-section-2.avif",
+            "width": 1440,
+            "height": 920
+          },
+          {
+            "src": "/respect-website/cases/adri-loka/desktop/en-section-3.webp",
+            "avif": "/respect-website/cases/adri-loka/desktop/en-section-3.avif",
+            "width": 1440,
+            "height": 761
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/adri-loka/desktop/en-footer.webp",
+          "avif": "/respect-website/cases/adri-loka/desktop/en-footer.avif",
+          "width": 1440,
+          "height": 875
+        },
+        "hero": {
+          "src": "/respect-website/cases/adri-loka/desktop/en-hero.webp",
+          "avif": "/respect-website/cases/adri-loka/desktop/en-hero.avif",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "mobile": {
+        "full": [
+          {
+            "src": "/respect-website/cases/adri-loka/mobile/en-full-01.webp",
+            "avif": "/respect-website/cases/adri-loka/mobile/en-full-01.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/adri-loka/mobile/en-full-02.webp",
+            "avif": "/respect-website/cases/adri-loka/mobile/en-full-02.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/adri-loka/mobile/en-full-03.webp",
+            "avif": "/respect-website/cases/adri-loka/mobile/en-full-03.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/adri-loka/mobile/en-full-04.webp",
+            "avif": "/respect-website/cases/adri-loka/mobile/en-full-04.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/adri-loka/mobile/en-full-05.webp",
+            "avif": "/respect-website/cases/adri-loka/mobile/en-full-05.avif",
+            "width": 780,
+            "height": 5970
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/adri-loka/mobile/en-section-1.webp",
+            "avif": "/respect-website/cases/adri-loka/mobile/en-section-1.avif",
+            "width": 780,
+            "height": 2190
+          },
+          {
+            "src": "/respect-website/cases/adri-loka/mobile/en-section-2.webp",
+            "avif": "/respect-website/cases/adri-loka/mobile/en-section-2.avif",
+            "width": 780,
+            "height": 2443
+          },
+          {
+            "src": "/respect-website/cases/adri-loka/mobile/en-section-3.webp",
+            "avif": "/respect-website/cases/adri-loka/mobile/en-section-3.avif",
+            "width": 780,
+            "height": 2712
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/adri-loka/mobile/en-footer.webp",
+          "avif": "/respect-website/cases/adri-loka/mobile/en-footer.avif",
+          "width": 780,
+          "height": 2792
+        },
+        "hero": {
+          "src": "/respect-website/cases/adri-loka/mobile/en-hero.webp",
+          "avif": "/respect-website/cases/adri-loka/mobile/en-hero.avif",
+          "width": 780,
+          "height": 1688
+        },
+        "menu": {
+          "src": "/respect-website/cases/adri-loka/mobile/en-menu.webp",
+          "avif": "/respect-website/cases/adri-loka/mobile/en-menu.avif",
+          "width": 780,
+          "height": 1688
+        }
+      },
+      "video": {
+        "desktop": {
+          "mp4": "/respect-website/cases/adri-loka/video/desktop-en.mp4",
+          "webm": "/respect-website/cases/adri-loka/video/desktop-en.webm",
+          "width": 1280,
+          "height": 720,
+          "poster": "/respect-website/cases/adri-loka/video/desktop-en-poster.webp"
+        },
+        "mobile": {
+          "mp4": "/respect-website/cases/adri-loka/video/mobile-en.mp4",
+          "webm": "/respect-website/cases/adri-loka/video/mobile-en.webm",
+          "width": 390,
+          "height": 844,
+          "poster": "/respect-website/cases/adri-loka/video/mobile-en-poster.webp"
+        }
+      }
+    }
+  },
+  "notes": [],
+  "brand": {
+    "backgrounds": [
+      {
+        "c": "rgb(14, 13, 11)",
+        "w": 46065900
+      },
+      {
+        "c": "rgb(23, 19, 16)",
+        "w": 6712923
+      },
+      {
+        "c": "rgb(11, 10, 9)",
+        "w": 4313310
+      },
+      {
+        "c": "rgb(19, 17, 16)",
+        "w": 2447520
+      },
+      {
+        "c": "rgb(236, 230, 220)",
+        "w": 2037762
+      },
+      {
+        "c": "rgb(33, 27, 21)",
+        "w": 1947630
+      },
+      {
+        "c": "rgba(14, 13, 11, 0.88)",
+        "w": 15101
+      },
+      {
+        "c": "rgb(185, 138, 84)",
+        "w": 7000
+      }
+    ],
+    "text": [
+      {
+        "c": "rgb(236, 230, 220)",
+        "w": 3468
+      },
+      {
+        "c": "rgba(236, 230, 220, 0.58)",
+        "w": 3354
+      },
+      {
+        "c": "rgb(185, 138, 84)",
+        "w": 385
+      },
+      {
+        "c": "rgba(236, 230, 220, 0.32)",
+        "w": 347
+      },
+      {
+        "c": "rgb(23, 19, 16)",
+        "w": 276
+      },
+      {
+        "c": "rgba(23, 19, 16, 0.64)",
+        "w": 151
+      }
+    ],
+    "buttons": [
+      {
+        "c": "rgb(236, 230, 220)",
+        "w": 3
+      }
+    ],
+    "header": "rgba(0, 0, 0, 0)",
+    "footer": "rgb(11, 10, 9)",
+    "fonts": {
+      "body": "Archivo, system-ui, sans-serif",
+      "h1": "Archivo, system-ui, sans-serif",
+      "h2": "Archivo, system-ui, sans-serif",
+      "button": "Archivo, system-ui, sans-serif"
+    },
+    "cssVars": {
+      "--bg": "#0e0d0b",
+      "--bg-soft": "#131110",
+      "--panel": "#171310",
+      "--espresso": "#211b15",
+      "--ivory": "#ece6dc",
+      "--dim": "rgba(236, 230, 220, 0.58)",
+      "--faint": "rgba(236, 230, 220, 0.32)",
+      "--ln": "rgba(236, 230, 220, 0.13)",
+      "--bronze": "#b98a54",
+      "--bronze-2": "#d8ac74",
+      "--light-bg": "#ece6dc",
+      "--dark-ink": "#171310"
+    },
+    "logo": {
+      "type": "img",
+      "src": "https://shereif10.github.io/Adri-Loka/assets/logo/adri-loka-logo.png"
+    }
+  },
+  "logo": "/respect-website/cases/adri-loka/logo.png"
+}

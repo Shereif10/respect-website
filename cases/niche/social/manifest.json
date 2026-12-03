@@ -1,0 +1,39 @@
+{
+  "banner": {
+    "src": "/respect-website/cases/niche/social/banner.webp",
+    "width": 1251,
+    "height": 550
+  },
+  "posts": [
+    {
+      "src": "/respect-website/cases/niche/social/post-01.webp",
+      "width": 403,
+      "height": 501
+    },
+    {
+      "src": "/respect-website/cases/niche/social/post-02.webp",
+      "width": 403,
+      "height": 504
+    },
+    {
+      "src": "/respect-website/cases/niche/social/post-03.webp",
+      "width": 404,
+      "height": 502
+    },
+    {
+      "src": "/respect-website/cases/niche/social/post-04.webp",
+      "width": 403,
+      "height": 503
+    },
+    {
+      "src": "/respect-website/cases/niche/social/post-05.webp",
+      "width": 403,
+      "height": 500
+    },
+    {
+      "src": "/respect-website/cases/niche/social/post-06.webp",
+      "width": 404,
+      "height": 502
+    }
+  ]
+}

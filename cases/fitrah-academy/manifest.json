@@ -1,0 +1,231 @@
+{
+  "slug": "fitrah-academy",
+  "source": "live",
+  "locales": {
+    "en": {
+      "url": "https://www.fitrah-academy.com/",
+      "title": "Fitrah Academy | Online Quran, Arabic & Islamic Education",
+      "desktop": {
+        "full": [
+          {
+            "src": "/respect-website/cases/fitrah-academy/desktop/en-full-01.webp",
+            "avif": "/respect-website/cases/fitrah-academy/desktop/en-full-01.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/fitrah-academy/desktop/en-full-02.webp",
+            "avif": "/respect-website/cases/fitrah-academy/desktop/en-full-02.avif",
+            "width": 1440,
+            "height": 2979
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/fitrah-academy/desktop/en-section-1.webp",
+            "avif": "/respect-website/cases/fitrah-academy/desktop/en-section-1.avif",
+            "width": 1440,
+            "height": 312
+          },
+          {
+            "src": "/respect-website/cases/fitrah-academy/desktop/en-section-2.webp",
+            "avif": "/respect-website/cases/fitrah-academy/desktop/en-section-2.avif",
+            "width": 1440,
+            "height": 1265
+          },
+          {
+            "src": "/respect-website/cases/fitrah-academy/desktop/en-section-3.webp",
+            "avif": "/respect-website/cases/fitrah-academy/desktop/en-section-3.avif",
+            "width": 1440,
+            "height": 825
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/fitrah-academy/desktop/en-footer.webp",
+          "avif": "/respect-website/cases/fitrah-academy/desktop/en-footer.avif",
+          "width": 1440,
+          "height": 324
+        },
+        "hero": {
+          "src": "/respect-website/cases/fitrah-academy/desktop/en-hero.webp",
+          "avif": "/respect-website/cases/fitrah-academy/desktop/en-hero.avif",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "mobile": {
+        "full": [
+          {
+            "src": "/respect-website/cases/fitrah-academy/mobile/en-full-01.webp",
+            "avif": "/respect-website/cases/fitrah-academy/mobile/en-full-01.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/fitrah-academy/mobile/en-full-02.webp",
+            "avif": "/respect-website/cases/fitrah-academy/mobile/en-full-02.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/fitrah-academy/mobile/en-full-03.webp",
+            "avif": "/respect-website/cases/fitrah-academy/mobile/en-full-03.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/fitrah-academy/mobile/en-full-04.webp",
+            "avif": "/respect-website/cases/fitrah-academy/mobile/en-full-04.avif",
+            "width": 780,
+            "height": 98
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/fitrah-academy/mobile/en-section-1.webp",
+            "avif": "/respect-website/cases/fitrah-academy/mobile/en-section-1.avif",
+            "width": 780,
+            "height": 2552
+          },
+          {
+            "src": "/respect-website/cases/fitrah-academy/mobile/en-section-2.webp",
+            "avif": "/respect-website/cases/fitrah-academy/mobile/en-section-2.avif",
+            "width": 780,
+            "height": 3350
+          },
+          {
+            "src": "/respect-website/cases/fitrah-academy/mobile/en-section-3.webp",
+            "avif": "/respect-website/cases/fitrah-academy/mobile/en-section-3.avif",
+            "width": 780,
+            "height": 880
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/fitrah-academy/mobile/en-footer.webp",
+          "avif": "/respect-website/cases/fitrah-academy/mobile/en-footer.avif",
+          "width": 780,
+          "height": 1625
+        },
+        "hero": {
+          "src": "/respect-website/cases/fitrah-academy/mobile/en-hero.webp",
+          "avif": "/respect-website/cases/fitrah-academy/mobile/en-hero.avif",
+          "width": 780,
+          "height": 1688
+        },
+        "menu": {
+          "src": "/respect-website/cases/fitrah-academy/mobile/en-menu.webp",
+          "avif": "/respect-website/cases/fitrah-academy/mobile/en-menu.avif",
+          "width": 780,
+          "height": 1688
+        }
+      },
+      "video": {
+        "desktop": {
+          "mp4": "/respect-website/cases/fitrah-academy/video/desktop-en.mp4",
+          "webm": "/respect-website/cases/fitrah-academy/video/desktop-en.webm",
+          "width": 1280,
+          "height": 720,
+          "poster": "/respect-website/cases/fitrah-academy/video/desktop-en-poster.webp"
+        },
+        "mobile": {
+          "mp4": "/respect-website/cases/fitrah-academy/video/mobile-en.mp4",
+          "webm": "/respect-website/cases/fitrah-academy/video/mobile-en.webm",
+          "width": 390,
+          "height": 844,
+          "poster": "/respect-website/cases/fitrah-academy/video/mobile-en-poster.webp"
+        }
+      }
+    }
+  },
+  "notes": [],
+  "brand": {
+    "backgrounds": [
+      {
+        "c": "rgb(238, 236, 230)",
+        "w": 20700150
+      },
+      {
+        "c": "rgb(3, 72, 69)",
+        "w": 7022550
+      },
+      {
+        "c": "rgba(245, 245, 245, 0.15)",
+        "w": 245904
+      },
+      {
+        "c": "rgba(13, 35, 24, 0.1)",
+        "w": 121180
+      },
+      {
+        "c": "rgb(162, 156, 123)",
+        "w": 104630
+      },
+      {
+        "c": "rgba(162, 156, 123, 0.1)",
+        "w": 102886
+      },
+      {
+        "c": "rgba(162, 156, 123, 0.35)",
+        "w": 216
+      },
+      {
+        "c": "rgb(37, 211, 102)",
+        "w": 0
+      }
+    ],
+    "text": [
+      {
+        "c": "rgb(226, 232, 240)",
+        "w": 1599
+      },
+      {
+        "c": "rgb(70, 81, 80)",
+        "w": 649
+      },
+      {
+        "c": "rgb(255, 255, 255)",
+        "w": 350
+      },
+      {
+        "c": "rgb(59, 74, 71)",
+        "w": 332
+      },
+      {
+        "c": "rgb(221, 221, 221)",
+        "w": 299
+      },
+      {
+        "c": "rgb(162, 156, 123)",
+        "w": 242
+      }
+    ],
+    "buttons": [
+      {
+        "c": "rgba(162, 156, 123, 0.35)",
+        "w": 6
+      },
+      {
+        "c": "rgb(162, 156, 123)",
+        "w": 4
+      },
+      {
+        "c": "rgba(162, 156, 123, 0.1)",
+        "w": 4
+      }
+    ],
+    "header": "rgba(0, 0, 0, 0)",
+    "footer": "rgb(3, 72, 69)",
+    "fonts": {
+      "body": "\"Cascadia Code\", monospace",
+      "h1": "\"Cascadia Code\", monospace",
+      "h2": "\"Cascadia Code\", monospace",
+      "button": "\"Cascadia Code\", monospace"
+    },
+    "cssVars": {},
+    "logo": {
+      "type": "img",
+      "src": "https://www.fitrah-academy.com/svg/logo.svg"
+    }
+  },
+  "logo": "/respect-website/cases/fitrah-academy/logo.svg"
+}

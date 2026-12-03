@@ -1,0 +1,243 @@
+{
+  "slug": "niche",
+  "source": "live",
+  "locales": {
+    "en": {
+      "url": "https://nichestoreeg.com/",
+      "title": "Niche Store",
+      "desktop": {
+        "full": [
+          {
+            "src": "/respect-website/cases/niche/desktop/en-full-01.webp",
+            "avif": "/respect-website/cases/niche/desktop/en-full-01.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/niche/desktop/en-full-02.webp",
+            "avif": "/respect-website/cases/niche/desktop/en-full-02.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/niche/desktop/en-full-03.webp",
+            "avif": "/respect-website/cases/niche/desktop/en-full-03.avif",
+            "width": 1440,
+            "height": 1205
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/niche/desktop/en-section-1.webp",
+            "avif": "/respect-website/cases/niche/desktop/en-section-1.avif",
+            "width": 1440,
+            "height": 849
+          },
+          {
+            "src": "/respect-website/cases/niche/desktop/en-section-2.webp",
+            "avif": "/respect-website/cases/niche/desktop/en-section-2.avif",
+            "width": 1440,
+            "height": 867
+          },
+          {
+            "src": "/respect-website/cases/niche/desktop/en-section-3.webp",
+            "avif": "/respect-website/cases/niche/desktop/en-section-3.avif",
+            "width": 1440,
+            "height": 761
+          }
+        ],
+        "hero": {
+          "src": "/respect-website/cases/niche/desktop/en-hero.webp",
+          "avif": "/respect-website/cases/niche/desktop/en-hero.avif",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "mobile": {
+        "full": [
+          {
+            "src": "/respect-website/cases/niche/mobile/en-full-01.webp",
+            "avif": "/respect-website/cases/niche/mobile/en-full-01.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/niche/mobile/en-full-02.webp",
+            "avif": "/respect-website/cases/niche/mobile/en-full-02.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/niche/mobile/en-full-03.webp",
+            "avif": "/respect-website/cases/niche/mobile/en-full-03.avif",
+            "width": 780,
+            "height": 4704
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/niche/mobile/en-section-1.webp",
+            "avif": "/respect-website/cases/niche/mobile/en-section-1.avif",
+            "width": 780,
+            "height": 2772
+          },
+          {
+            "src": "/respect-website/cases/niche/mobile/en-section-2.webp",
+            "avif": "/respect-website/cases/niche/mobile/en-section-2.avif",
+            "width": 780,
+            "height": 1658
+          },
+          {
+            "src": "/respect-website/cases/niche/mobile/en-section-3.webp",
+            "avif": "/respect-website/cases/niche/mobile/en-section-3.avif",
+            "width": 780,
+            "height": 3285
+          }
+        ],
+        "hero": {
+          "src": "/respect-website/cases/niche/mobile/en-hero.webp",
+          "avif": "/respect-website/cases/niche/mobile/en-hero.avif",
+          "width": 780,
+          "height": 1688
+        },
+        "menu": {
+          "src": "/respect-website/cases/niche/mobile/en-menu.webp",
+          "avif": "/respect-website/cases/niche/mobile/en-menu.avif",
+          "width": 780,
+          "height": 1688
+        }
+      },
+      "video": {
+        "desktop": {
+          "mp4": "/respect-website/cases/niche/video/desktop-en.mp4",
+          "webm": "/respect-website/cases/niche/video/desktop-en.webm",
+          "width": 1280,
+          "height": 720,
+          "poster": "/respect-website/cases/niche/video/desktop-en-poster.webp"
+        },
+        "mobile": {
+          "mp4": "/respect-website/cases/niche/video/mobile-en.mp4",
+          "webm": "/respect-website/cases/niche/video/mobile-en.webm",
+          "width": 390,
+          "height": 844,
+          "poster": "/respect-website/cases/niche/video/mobile-en-poster.webp"
+        }
+      }
+    }
+  },
+  "notes": [
+    "desktop/en: no <footer> found",
+    "mobile/en: no <footer> found"
+  ],
+  "brand": {
+    "backgrounds": [
+      {
+        "c": "rgb(255, 255, 255)",
+        "w": 24014863
+      },
+      {
+        "c": "rgb(247, 247, 245)",
+        "w": 9915296
+      },
+      {
+        "c": "rgb(17, 17, 17)",
+        "w": 9292442
+      },
+      {
+        "c": "rgb(233, 231, 226)",
+        "w": 3180000
+      },
+      {
+        "c": "rgba(18, 18, 18, 0.1)",
+        "w": 1868160
+      },
+      {
+        "c": "rgba(255, 255, 255, 0.03)",
+        "w": 338291
+      },
+      {
+        "c": "rgba(255, 255, 255, 0.04)",
+        "w": 213739
+      },
+      {
+        "c": "rgba(17, 17, 17, 0.22)",
+        "w": 205440
+      }
+    ],
+    "text": [
+      {
+        "c": "rgb(17, 17, 17)",
+        "w": 1420
+      },
+      {
+        "c": "rgb(255, 255, 255)",
+        "w": 650
+      },
+      {
+        "c": "rgb(168, 117, 35)",
+        "w": 265
+      },
+      {
+        "c": "rgba(17, 17, 17, 0.58)",
+        "w": 233
+      },
+      {
+        "c": "rgba(255, 255, 255, 0.66)",
+        "w": 182
+      },
+      {
+        "c": "rgba(17, 17, 17, 0.62)",
+        "w": 156
+      }
+    ],
+    "buttons": [
+      {
+        "c": "rgba(255, 255, 255, 0.88)",
+        "w": 28
+      },
+      {
+        "c": "rgb(204, 145, 43)",
+        "w": 8
+      },
+      {
+        "c": "rgba(255, 255, 255, 0.96)",
+        "w": 4
+      },
+      {
+        "c": "rgb(17, 17, 17)",
+        "w": 2
+      }
+    ],
+    "header": "rgba(0, 0, 0, 0)",
+    "footer": "rgba(0, 0, 0, 0)",
+    "fonts": {
+      "body": "Assistant, sans-serif",
+      "h1": "Assistant, sans-serif",
+      "h2": "Assistant, sans-serif",
+      "button": "Arial"
+    },
+    "cssVars": {
+      "--n-gold": "#CC912B",
+      "--n-gold-deep": "#A87523",
+      "--n-black": "#111111",
+      "--n-white": "#FFFFFF",
+      "--n-bone": "#F7F7F5",
+      "--n-line": "rgba(17, 17, 17, .1)",
+      "--n-line-soft": "rgba(17, 17, 17, .07)",
+      "--n-muted": "rgba(17, 17, 17, .62)",
+      "--n-muted-strong": "rgba(17, 17, 17, .85)",
+      "--n-white-muted": "rgba(255, 255, 255, .64)",
+      "--jdgm-primary-color": "#108474",
+      "--jdgm-secondary-color": "rgba(16,132,116,0.1)",
+      "--jdgm-star-color": "#108474",
+      "--jdgm-write-review-bg-color": "#108474",
+      "--jdgm-paginate-color": "#108474",
+      "--jdgm-reviewer-name-color": "#108474"
+    },
+    "logo": {
+      "type": "img",
+      "src": "https://nichestoreeg.com/cdn/shop/files/logo_niche_new.png?v=1789906400&width=130"
+    }
+  },
+  "logo": "/respect-website/cases/niche/logo.png"
+}

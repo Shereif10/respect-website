@@ -1,0 +1,39 @@
+{
+  "banner": {
+    "src": "/respect-website/cases/prime-shield/social/banner.webp",
+    "width": 1275,
+    "height": 538
+  },
+  "posts": [
+    {
+      "src": "/respect-website/cases/prime-shield/social/post-01.webp",
+      "width": 400,
+      "height": 501
+    },
+    {
+      "src": "/respect-website/cases/prime-shield/social/post-02.webp",
+      "width": 399,
+      "height": 498
+    },
+    {
+      "src": "/respect-website/cases/prime-shield/social/post-03.webp",
+      "width": 400,
+      "height": 500
+    },
+    {
+      "src": "/respect-website/cases/prime-shield/social/post-04.webp",
+      "width": 400,
+      "height": 501
+    },
+    {
+      "src": "/respect-website/cases/prime-shield/social/post-05.webp",
+      "width": 400,
+      "height": 503
+    },
+    {
+      "src": "/respect-website/cases/prime-shield/social/post-06.webp",
+      "width": 400,
+      "height": 503
+    }
+  ]
+}

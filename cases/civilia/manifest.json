@@ -1,0 +1,366 @@
+{
+  "slug": "civilia",
+  "source": "live",
+  "locales": {
+    "en": {
+      "url": "https://civiliadevelopments.com/en",
+      "title": "Civilia Developments | From Land To Landmark",
+      "desktop": {
+        "full": [
+          {
+            "src": "/respect-website/cases/civilia/desktop/en-full-01.webp",
+            "avif": "/respect-website/cases/civilia/desktop/en-full-01.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/civilia/desktop/en-full-02.webp",
+            "avif": "/respect-website/cases/civilia/desktop/en-full-02.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/civilia/desktop/en-full-03.webp",
+            "avif": "/respect-website/cases/civilia/desktop/en-full-03.avif",
+            "width": 1440,
+            "height": 380
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/civilia/desktop/en-section-1.webp",
+            "avif": "/respect-website/cases/civilia/desktop/en-section-1.avif",
+            "width": 1440,
+            "height": 623
+          },
+          {
+            "src": "/respect-website/cases/civilia/desktop/en-section-2.webp",
+            "avif": "/respect-website/cases/civilia/desktop/en-section-2.avif",
+            "width": 1440,
+            "height": 1188
+          },
+          {
+            "src": "/respect-website/cases/civilia/desktop/en-section-3.webp",
+            "avif": "/respect-website/cases/civilia/desktop/en-section-3.avif",
+            "width": 1440,
+            "height": 498
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/civilia/desktop/en-footer.webp",
+          "avif": "/respect-website/cases/civilia/desktop/en-footer.avif",
+          "width": 1440,
+          "height": 470
+        },
+        "hero": {
+          "src": "/respect-website/cases/civilia/desktop/en-hero.webp",
+          "avif": "/respect-website/cases/civilia/desktop/en-hero.avif",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "mobile": {
+        "full": [
+          {
+            "src": "/respect-website/cases/civilia/mobile/en-full-01.webp",
+            "avif": "/respect-website/cases/civilia/mobile/en-full-01.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/civilia/mobile/en-full-02.webp",
+            "avif": "/respect-website/cases/civilia/mobile/en-full-02.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/civilia/mobile/en-full-03.webp",
+            "avif": "/respect-website/cases/civilia/mobile/en-full-03.avif",
+            "width": 780,
+            "height": 2272
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/civilia/mobile/en-section-1.webp",
+            "avif": "/respect-website/cases/civilia/mobile/en-section-1.avif",
+            "width": 780,
+            "height": 1832
+          },
+          {
+            "src": "/respect-website/cases/civilia/mobile/en-section-2.webp",
+            "avif": "/respect-website/cases/civilia/mobile/en-section-2.avif",
+            "width": 780,
+            "height": 2606
+          },
+          {
+            "src": "/respect-website/cases/civilia/mobile/en-section-3.webp",
+            "avif": "/respect-website/cases/civilia/mobile/en-section-3.avif",
+            "width": 780,
+            "height": 1280
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/civilia/mobile/en-footer.webp",
+          "avif": "/respect-website/cases/civilia/mobile/en-footer.avif",
+          "width": 780,
+          "height": 2436
+        },
+        "hero": {
+          "src": "/respect-website/cases/civilia/mobile/en-hero.webp",
+          "avif": "/respect-website/cases/civilia/mobile/en-hero.avif",
+          "width": 780,
+          "height": 1688
+        },
+        "menu": {
+          "src": "/respect-website/cases/civilia/mobile/en-menu.webp",
+          "avif": "/respect-website/cases/civilia/mobile/en-menu.avif",
+          "width": 780,
+          "height": 1688
+        }
+      },
+      "video": {
+        "desktop": {
+          "mp4": "/respect-website/cases/civilia/video/desktop-en.mp4",
+          "webm": "/respect-website/cases/civilia/video/desktop-en.webm",
+          "width": 1280,
+          "height": 720,
+          "poster": "/respect-website/cases/civilia/video/desktop-en-poster.webp"
+        },
+        "mobile": {
+          "mp4": "/respect-website/cases/civilia/video/mobile-en.mp4",
+          "webm": "/respect-website/cases/civilia/video/mobile-en.webm",
+          "width": 390,
+          "height": 844,
+          "poster": "/respect-website/cases/civilia/video/mobile-en-poster.webp"
+        }
+      }
+    },
+    "ar": {
+      "url": "https://civiliadevelopments.com/ar",
+      "title": "Civilia Developments | From Land To Landmark",
+      "desktop": {
+        "full": [
+          {
+            "src": "/respect-website/cases/civilia/desktop/ar-full-01.webp",
+            "avif": "/respect-website/cases/civilia/desktop/ar-full-01.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/civilia/desktop/ar-full-02.webp",
+            "avif": "/respect-website/cases/civilia/desktop/ar-full-02.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/civilia/desktop/ar-full-03.webp",
+            "avif": "/respect-website/cases/civilia/desktop/ar-full-03.avif",
+            "width": 1440,
+            "height": 218
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/civilia/desktop/ar-section-1.webp",
+            "avif": "/respect-website/cases/civilia/desktop/ar-section-1.avif",
+            "width": 1440,
+            "height": 623
+          },
+          {
+            "src": "/respect-website/cases/civilia/desktop/ar-section-2.webp",
+            "avif": "/respect-website/cases/civilia/desktop/ar-section-2.avif",
+            "width": 1440,
+            "height": 1170
+          },
+          {
+            "src": "/respect-website/cases/civilia/desktop/ar-section-3.webp",
+            "avif": "/respect-website/cases/civilia/desktop/ar-section-3.avif",
+            "width": 1440,
+            "height": 498
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/civilia/desktop/ar-footer.webp",
+          "avif": "/respect-website/cases/civilia/desktop/ar-footer.avif",
+          "width": 1440,
+          "height": 434
+        },
+        "hero": {
+          "src": "/respect-website/cases/civilia/desktop/ar-hero.webp",
+          "avif": "/respect-website/cases/civilia/desktop/ar-hero.avif",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "mobile": {
+        "full": [
+          {
+            "src": "/respect-website/cases/civilia/mobile/ar-full-01.webp",
+            "avif": "/respect-website/cases/civilia/mobile/ar-full-01.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/civilia/mobile/ar-full-02.webp",
+            "avif": "/respect-website/cases/civilia/mobile/ar-full-02.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/civilia/mobile/ar-full-03.webp",
+            "avif": "/respect-website/cases/civilia/mobile/ar-full-03.avif",
+            "width": 780,
+            "height": 960
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/civilia/mobile/ar-section-1.webp",
+            "avif": "/respect-website/cases/civilia/mobile/ar-section-1.avif",
+            "width": 780,
+            "height": 1688
+          },
+          {
+            "src": "/respect-website/cases/civilia/mobile/ar-section-2.webp",
+            "avif": "/respect-website/cases/civilia/mobile/ar-section-2.avif",
+            "width": 780,
+            "height": 2427
+          },
+          {
+            "src": "/respect-website/cases/civilia/mobile/ar-section-3.webp",
+            "avif": "/respect-website/cases/civilia/mobile/ar-section-3.avif",
+            "width": 780,
+            "height": 1280
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/civilia/mobile/ar-footer.webp",
+          "avif": "/respect-website/cases/civilia/mobile/ar-footer.avif",
+          "width": 780,
+          "height": 2273
+        },
+        "hero": {
+          "src": "/respect-website/cases/civilia/mobile/ar-hero.webp",
+          "avif": "/respect-website/cases/civilia/mobile/ar-hero.avif",
+          "width": 780,
+          "height": 1688
+        },
+        "menu": {
+          "src": "/respect-website/cases/civilia/mobile/ar-menu.webp",
+          "avif": "/respect-website/cases/civilia/mobile/ar-menu.avif",
+          "width": 780,
+          "height": 1688
+        }
+      },
+      "video": {
+        "desktop": {
+          "mp4": "/respect-website/cases/civilia/video/desktop-ar.mp4",
+          "webm": "/respect-website/cases/civilia/video/desktop-ar.webm",
+          "width": 1280,
+          "height": 720,
+          "poster": "/respect-website/cases/civilia/video/desktop-ar-poster.webp"
+        },
+        "mobile": {
+          "mp4": "/respect-website/cases/civilia/video/mobile-ar.mp4",
+          "webm": "/respect-website/cases/civilia/video/mobile-ar.webm",
+          "width": 390,
+          "height": 844,
+          "poster": "/respect-website/cases/civilia/video/mobile-ar-poster.webp"
+        }
+      }
+    }
+  },
+  "notes": [],
+  "brand": {
+    "backgrounds": [
+      {
+        "c": "rgb(255, 253, 250)",
+        "w": 44996700
+      },
+      {
+        "c": "rgba(0, 0, 0, 0.3)",
+        "w": 3225600
+      },
+      {
+        "c": "rgb(205, 20, 23)",
+        "w": 1682176
+      },
+      {
+        "c": "rgb(25, 25, 25)",
+        "w": 1611180
+      },
+      {
+        "c": "rgb(24, 24, 24)",
+        "w": 1593600
+      },
+      {
+        "c": "rgb(245, 233, 75)",
+        "w": 307200
+      },
+      {
+        "c": "rgb(205, 0, 1)",
+        "w": 280836
+      },
+      {
+        "c": "rgb(255, 255, 255)",
+        "w": 7360
+      }
+    ],
+    "text": [
+      {
+        "c": "rgb(255, 255, 255)",
+        "w": 2220
+      },
+      {
+        "c": "rgb(61, 61, 61)",
+        "w": 478
+      },
+      {
+        "c": "rgb(243, 243, 243)",
+        "w": 316
+      },
+      {
+        "c": "rgb(142, 142, 142)",
+        "w": 295
+      },
+      {
+        "c": "rgb(24, 24, 24)",
+        "w": 229
+      },
+      {
+        "c": "rgb(64, 64, 48)",
+        "w": 134
+      }
+    ],
+    "buttons": [
+      {
+        "c": "rgb(205, 20, 23)",
+        "w": 8
+      },
+      {
+        "c": "rgba(0, 0, 0, 0.2)",
+        "w": 2
+      }
+    ],
+    "header": "rgba(0, 0, 0, 0)",
+    "footer": "rgb(25, 25, 25)",
+    "fonts": {
+      "body": "Georgetown, serif",
+      "h1": "Georgetown, serif",
+      "h2": "Georgetown, serif",
+      "button": "Georgetown, serif"
+    },
+    "cssVars": {
+      "--paper": "#fffdfa",
+      "--red": "#cd1417",
+      "--ink": "#181818",
+      "--cream": "#fef7ec"
+    },
+    "logo": {
+      "type": "img",
+      "src": "https://civiliadevelopments.com/assets/civilia-logo-small.svg"
+    }
+  },
+  "logo": "/respect-website/cases/civilia/logo.svg"
+}

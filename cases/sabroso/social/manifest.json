@@ -1,0 +1,39 @@
+{
+  "banner": {
+    "src": "/respect-website/cases/sabroso/social/banner.webp",
+    "width": 1248,
+    "height": 260
+  },
+  "posts": [
+    {
+      "src": "/respect-website/cases/sabroso/social/post-01.webp",
+      "width": 400,
+      "height": 501
+    },
+    {
+      "src": "/respect-website/cases/sabroso/social/post-02.webp",
+      "width": 400,
+      "height": 500
+    },
+    {
+      "src": "/respect-website/cases/sabroso/social/post-03.webp",
+      "width": 401,
+      "height": 501
+    },
+    {
+      "src": "/respect-website/cases/sabroso/social/post-04.webp",
+      "width": 400,
+      "height": 501
+    },
+    {
+      "src": "/respect-website/cases/sabroso/social/post-05.webp",
+      "width": 400,
+      "height": 501
+    },
+    {
+      "src": "/respect-website/cases/sabroso/social/post-06.webp",
+      "width": 401,
+      "height": 502
+    }
+  ]
+}

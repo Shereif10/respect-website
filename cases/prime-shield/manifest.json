@@ -1,0 +1,81 @@
+{
+  "slug": "prime-shield",
+  "source": "figma",
+  "locales": {
+    "main": {
+      "desktop": {
+        "full": [
+          {
+            "src": "/respect-website/cases/prime-shield/desktop/main-full-01.webp",
+            "avif": "/respect-website/cases/prime-shield/desktop/main-full-01.avif",
+            "width": 1440,
+            "height": 4000
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/desktop/main-full-02.webp",
+            "avif": "/respect-website/cases/prime-shield/desktop/main-full-02.avif",
+            "width": 1440,
+            "height": 4000
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/desktop/main-full-03.webp",
+            "avif": "/respect-website/cases/prime-shield/desktop/main-full-03.avif",
+            "width": 1440,
+            "height": 4000
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/desktop/main-full-04.webp",
+            "avif": "/respect-website/cases/prime-shield/desktop/main-full-04.avif",
+            "width": 1440,
+            "height": 4000
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/desktop/main-full-05.webp",
+            "avif": "/respect-website/cases/prime-shield/desktop/main-full-05.avif",
+            "width": 1440,
+            "height": 4000
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/desktop/main-full-06.webp",
+            "avif": "/respect-website/cases/prime-shield/desktop/main-full-06.avif",
+            "width": 1440,
+            "height": 4000
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/desktop/main-full-07.webp",
+            "avif": "/respect-website/cases/prime-shield/desktop/main-full-07.avif",
+            "width": 1440,
+            "height": 4000
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/desktop/main-full-08.webp",
+            "avif": "/respect-website/cases/prime-shield/desktop/main-full-08.avif",
+            "width": 1440,
+            "height": 234
+          }
+        ],
+        "hero": {
+          "src": "/respect-website/cases/prime-shield/desktop/main-hero.webp",
+          "avif": "/respect-website/cases/prime-shield/desktop/main-hero.avif",
+          "width": 1440,
+          "height": 810
+        },
+        "sections": []
+      },
+      "video": {
+        "desktop": {
+          "mp4": "/respect-website/cases/prime-shield/video/desktop-main.mp4",
+          "webm": "/respect-website/cases/prime-shield/video/desktop-main.webm",
+          "width": 1280,
+          "height": 720,
+          "poster": "/respect-website/cases/prime-shield/video/desktop-main-poster.webp"
+        }
+      }
+    }
+  },
+  "notes": [
+    "Figma fallback (no live site): desktop only, video is a pan over the full-page design"
+  ],
+  "brand": null,
+  "logo": null
+}

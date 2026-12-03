@@ -1,0 +1,24 @@
+{
+  "banner": {
+    "src": "/respect-website/cases/abo-tarek/social/banner.webp",
+    "width": 1247,
+    "height": 549
+  },
+  "posts": [
+    {
+      "src": "/respect-website/cases/abo-tarek/social/post-01.webp",
+      "width": 400,
+      "height": 501
+    },
+    {
+      "src": "/respect-website/cases/abo-tarek/social/post-02.webp",
+      "width": 401,
+      "height": 501
+    },
+    {
+      "src": "/respect-website/cases/abo-tarek/social/post-03.webp",
+      "width": 400,
+      "height": 501
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "logo": {
+    "src": "/respect-website/cases/rowad-al-qimma/brand/logo.webp",
+    "width": 1401,
+    "height": 801
+  },
+  "system": [
+    {
+      "src": "/respect-website/cases/rowad-al-qimma/brand/system-01.webp",
+      "width": 1401,
+      "height": 801
+    },
+    {
+      "src": "/respect-website/cases/rowad-al-qimma/brand/system-02.webp",
+      "width": 1401,
+      "height": 801
+    },
+    {
+      "src": "/respect-website/cases/rowad-al-qimma/brand/system-03.webp",
+      "width": 1401,
+      "height": 801
+    },
+    {
+      "src": "/respect-website/cases/rowad-al-qimma/brand/system-04.webp",
+      "width": 1401,
+      "height": 801
+    },
+    {
+      "src": "/respect-website/cases/rowad-al-qimma/brand/system-05.webp",
+      "width": 1401,
+      "height": 801
+    },
+    {
+      "src": "/respect-website/cases/rowad-al-qimma/brand/system-06.webp",
+      "width": 1401,
+      "height": 801
+    }
+  ],
+  "applications": [
+    {
+      "src": "/respect-website/cases/rowad-al-qimma/brand/app-01.webp",
+      "width": 1401,
+      "height": 801
+    },
+    {
+      "src": "/respect-website/cases/rowad-al-qimma/brand/app-02.webp",
+      "width": 1401,
+      "height": 801
+    },
+    {
+      "src": "/respect-website/cases/rowad-al-qimma/brand/app-03.webp",
+      "width": 1401,
+      "height": 801
+    },
+    {
+      "src": "/respect-website/cases/rowad-al-qimma/brand/app-04.webp",
+      "width": 1401,
+      "height": 801
+    },
+    {
+      "src": "/respect-website/cases/rowad-al-qimma/brand/app-05.webp",
+      "width": 1401,
+      "height": 801
+    },
+    {
+      "src": "/respect-website/cases/rowad-al-qimma/brand/app-06.webp",
+      "width": 1401,
+      "height": 801
+    },
+    {
+      "src": "/respect-website/cases/rowad-al-qimma/brand/app-07.webp",
+      "width": 1401,
+      "height": 801
+    },
+    {
+      "src": "/respect-website/cases/rowad-al-qimma/brand/app-08.webp",
+      "width": 1401,
+      "height": 801
+    },
+    {
+      "src": "/respect-website/cases/rowad-al-qimma/brand/app-09.webp",
+      "width": 1401,
+      "height": 801
+    }
+  ]
+}

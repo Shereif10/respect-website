@@ -1,0 +1,54 @@
+{
+  "banner": {
+    "src": "/respect-website/cases/essences-parfums/social/banner.webp",
+    "width": 1242,
+    "height": 547
+  },
+  "posts": [
+    {
+      "src": "/respect-website/cases/essences-parfums/social/post-01.webp",
+      "width": 399,
+      "height": 498
+    },
+    {
+      "src": "/respect-website/cases/essences-parfums/social/post-02.webp",
+      "width": 400,
+      "height": 498
+    },
+    {
+      "src": "/respect-website/cases/essences-parfums/social/post-03.webp",
+      "width": 399,
+      "height": 497
+    },
+    {
+      "src": "/respect-website/cases/essences-parfums/social/post-04.webp",
+      "width": 399,
+      "height": 499
+    },
+    {
+      "src": "/respect-website/cases/essences-parfums/social/post-05.webp",
+      "width": 400,
+      "height": 495
+    },
+    {
+      "src": "/respect-website/cases/essences-parfums/social/post-06.webp",
+      "width": 398,
+      "height": 492
+    },
+    {
+      "src": "/respect-website/cases/essences-parfums/social/post-07.webp",
+      "width": 399,
+      "height": 496
+    },
+    {
+      "src": "/respect-website/cases/essences-parfums/social/post-08.webp",
+      "width": 395,
+      "height": 501
+    },
+    {
+      "src": "/respect-website/cases/essences-parfums/social/post-09.webp",
+      "width": 397,
+      "height": 489
+    }
+  ]
+}

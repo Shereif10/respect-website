@@ -1,0 +1,9 @@
+User-Agent: *
+Allow: /
+Disallow: /studio
+Disallow: /api/
+Disallow: /en/preview/
+Disallow: /ar/preview/
+
+Host: https://shereif10.github.io/respect-website
+Sitemap: https://shereif10.github.io/respect-website/sitemap.xml
