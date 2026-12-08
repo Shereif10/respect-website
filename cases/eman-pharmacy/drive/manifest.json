@@ -1,0 +1,33 @@
+{
+  "social": [],
+  "brand": {
+    "system": [],
+    "applications": [
+      {
+        "src": "/respect-website/cases/eman-pharmacy/drive/app-01.webp",
+        "width": 1600,
+        "height": 487
+      },
+      {
+        "src": "/respect-website/cases/eman-pharmacy/drive/app-02.webp",
+        "width": 1064,
+        "height": 1315
+      },
+      {
+        "src": "/respect-website/cases/eman-pharmacy/drive/app-03.webp",
+        "width": 1064,
+        "height": 1315
+      },
+      {
+        "src": "/respect-website/cases/eman-pharmacy/drive/app-04.webp",
+        "width": 1064,
+        "height": 591
+      }
+    ],
+    "logo": {
+      "src": "/respect-website/cases/eman-pharmacy/drive/logo.webp",
+      "width": 1063,
+      "height": 591
+    }
+  }
+}
