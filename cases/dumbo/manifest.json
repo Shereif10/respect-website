@@ -1,0 +1,394 @@
+{
+  "slug": "dumbo",
+  "source": "live",
+  "locales": {
+    "en": {
+      "url": "https://shereif10.github.io/dumbo/en/",
+      "title": "DUMBO Nursery | More than a nursery, a second home",
+      "desktop": {
+        "full": [
+          {
+            "src": "/respect-website/cases/dumbo/desktop/en-full-01.webp",
+            "avif": "/respect-website/cases/dumbo/desktop/en-full-01.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/dumbo/desktop/en-full-02.webp",
+            "avif": "/respect-website/cases/dumbo/desktop/en-full-02.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/dumbo/desktop/en-full-03.webp",
+            "avif": "/respect-website/cases/dumbo/desktop/en-full-03.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/dumbo/desktop/en-full-04.webp",
+            "avif": "/respect-website/cases/dumbo/desktop/en-full-04.avif",
+            "width": 1440,
+            "height": 469
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/dumbo/desktop/en-section-1.webp",
+            "avif": "/respect-website/cases/dumbo/desktop/en-section-1.avif",
+            "width": 1440,
+            "height": 257
+          },
+          {
+            "src": "/respect-website/cases/dumbo/desktop/en-section-2.webp",
+            "avif": "/respect-website/cases/dumbo/desktop/en-section-2.avif",
+            "width": 1440,
+            "height": 1106
+          },
+          {
+            "src": "/respect-website/cases/dumbo/desktop/en-section-3.webp",
+            "avif": "/respect-website/cases/dumbo/desktop/en-section-3.avif",
+            "width": 1440,
+            "height": 588
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/dumbo/desktop/en-footer.webp",
+          "avif": "/respect-website/cases/dumbo/desktop/en-footer.avif",
+          "width": 1440,
+          "height": 575
+        },
+        "hero": {
+          "src": "/respect-website/cases/dumbo/desktop/en-hero.webp",
+          "avif": "/respect-website/cases/dumbo/desktop/en-hero.avif",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "mobile": {
+        "full": [
+          {
+            "src": "/respect-website/cases/dumbo/mobile/en-full-01.webp",
+            "avif": "/respect-website/cases/dumbo/mobile/en-full-01.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/dumbo/mobile/en-full-02.webp",
+            "avif": "/respect-website/cases/dumbo/mobile/en-full-02.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/dumbo/mobile/en-full-03.webp",
+            "avif": "/respect-website/cases/dumbo/mobile/en-full-03.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/dumbo/mobile/en-full-04.webp",
+            "avif": "/respect-website/cases/dumbo/mobile/en-full-04.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/dumbo/mobile/en-full-05.webp",
+            "avif": "/respect-website/cases/dumbo/mobile/en-full-05.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/dumbo/mobile/en-full-06.webp",
+            "avif": "/respect-website/cases/dumbo/mobile/en-full-06.avif",
+            "width": 780,
+            "height": 318
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/dumbo/mobile/en-section-1.webp",
+            "avif": "/respect-website/cases/dumbo/mobile/en-section-1.avif",
+            "width": 780,
+            "height": 810
+          },
+          {
+            "src": "/respect-website/cases/dumbo/mobile/en-section-2.webp",
+            "avif": "/respect-website/cases/dumbo/mobile/en-section-2.avif",
+            "width": 780,
+            "height": 2378
+          },
+          {
+            "src": "/respect-website/cases/dumbo/mobile/en-section-3.webp",
+            "avif": "/respect-website/cases/dumbo/mobile/en-section-3.avif",
+            "width": 780,
+            "height": 4000
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/dumbo/mobile/en-footer.webp",
+          "avif": "/respect-website/cases/dumbo/mobile/en-footer.avif",
+          "width": 780,
+          "height": 3371
+        },
+        "hero": {
+          "src": "/respect-website/cases/dumbo/mobile/en-hero.webp",
+          "avif": "/respect-website/cases/dumbo/mobile/en-hero.avif",
+          "width": 780,
+          "height": 1688
+        },
+        "menu": {
+          "src": "/respect-website/cases/dumbo/mobile/en-menu.webp",
+          "avif": "/respect-website/cases/dumbo/mobile/en-menu.avif",
+          "width": 780,
+          "height": 1688
+        }
+      },
+      "video": {
+        "desktop": {
+          "mp4": "/respect-website/cases/dumbo/video/desktop-en.mp4",
+          "webm": "/respect-website/cases/dumbo/video/desktop-en.webm",
+          "width": 1280,
+          "height": 720,
+          "poster": "/respect-website/cases/dumbo/video/desktop-en-poster.webp"
+        },
+        "mobile": {
+          "mp4": "/respect-website/cases/dumbo/video/mobile-en.mp4",
+          "webm": "/respect-website/cases/dumbo/video/mobile-en.webm",
+          "width": 390,
+          "height": 844,
+          "poster": "/respect-website/cases/dumbo/video/mobile-en-poster.webp"
+        }
+      }
+    },
+    "ar": {
+      "url": "https://shereif10.github.io/dumbo/ar/",
+      "title": "حضانة دامبو | أكتر من مجرد حضانة، بيت تاني لطفلك",
+      "desktop": {
+        "full": [
+          {
+            "src": "/respect-website/cases/dumbo/desktop/ar-full-01.webp",
+            "avif": "/respect-website/cases/dumbo/desktop/ar-full-01.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/dumbo/desktop/ar-full-02.webp",
+            "avif": "/respect-website/cases/dumbo/desktop/ar-full-02.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/dumbo/desktop/ar-full-03.webp",
+            "avif": "/respect-website/cases/dumbo/desktop/ar-full-03.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/dumbo/desktop/ar-full-04.webp",
+            "avif": "/respect-website/cases/dumbo/desktop/ar-full-04.avif",
+            "width": 1440,
+            "height": 48
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/dumbo/desktop/ar-section-1.webp",
+            "avif": "/respect-website/cases/dumbo/desktop/ar-section-1.avif",
+            "width": 1440,
+            "height": 258
+          },
+          {
+            "src": "/respect-website/cases/dumbo/desktop/ar-section-2.webp",
+            "avif": "/respect-website/cases/dumbo/desktop/ar-section-2.avif",
+            "width": 1440,
+            "height": 1049
+          },
+          {
+            "src": "/respect-website/cases/dumbo/desktop/ar-section-3.webp",
+            "avif": "/respect-website/cases/dumbo/desktop/ar-section-3.avif",
+            "width": 1440,
+            "height": 588
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/dumbo/desktop/ar-footer.webp",
+          "avif": "/respect-website/cases/dumbo/desktop/ar-footer.avif",
+          "width": 1440,
+          "height": 569
+        },
+        "hero": {
+          "src": "/respect-website/cases/dumbo/desktop/ar-hero.webp",
+          "avif": "/respect-website/cases/dumbo/desktop/ar-hero.avif",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "mobile": {
+        "full": [
+          {
+            "src": "/respect-website/cases/dumbo/mobile/ar-full-01.webp",
+            "avif": "/respect-website/cases/dumbo/mobile/ar-full-01.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/dumbo/mobile/ar-full-02.webp",
+            "avif": "/respect-website/cases/dumbo/mobile/ar-full-02.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/dumbo/mobile/ar-full-03.webp",
+            "avif": "/respect-website/cases/dumbo/mobile/ar-full-03.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/dumbo/mobile/ar-full-04.webp",
+            "avif": "/respect-website/cases/dumbo/mobile/ar-full-04.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/dumbo/mobile/ar-full-05.webp",
+            "avif": "/respect-website/cases/dumbo/mobile/ar-full-05.avif",
+            "width": 780,
+            "height": 5926
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/dumbo/mobile/ar-section-1.webp",
+            "avif": "/respect-website/cases/dumbo/mobile/ar-section-1.avif",
+            "width": 780,
+            "height": 768
+          },
+          {
+            "src": "/respect-website/cases/dumbo/mobile/ar-section-2.webp",
+            "avif": "/respect-website/cases/dumbo/mobile/ar-section-2.avif",
+            "width": 780,
+            "height": 2129
+          },
+          {
+            "src": "/respect-website/cases/dumbo/mobile/ar-section-3.webp",
+            "avif": "/respect-website/cases/dumbo/mobile/ar-section-3.avif",
+            "width": 780,
+            "height": 3881
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/dumbo/mobile/ar-footer.webp",
+          "avif": "/respect-website/cases/dumbo/mobile/ar-footer.avif",
+          "width": 780,
+          "height": 3175
+        },
+        "hero": {
+          "src": "/respect-website/cases/dumbo/mobile/ar-hero.webp",
+          "avif": "/respect-website/cases/dumbo/mobile/ar-hero.avif",
+          "width": 780,
+          "height": 1688
+        },
+        "menu": {
+          "src": "/respect-website/cases/dumbo/mobile/ar-menu.webp",
+          "avif": "/respect-website/cases/dumbo/mobile/ar-menu.avif",
+          "width": 780,
+          "height": 1688
+        }
+      },
+      "video": {
+        "desktop": {
+          "mp4": "/respect-website/cases/dumbo/video/desktop-ar.mp4",
+          "webm": "/respect-website/cases/dumbo/video/desktop-ar.webm",
+          "width": 1280,
+          "height": 720,
+          "poster": "/respect-website/cases/dumbo/video/desktop-ar-poster.webp"
+        },
+        "mobile": {
+          "mp4": "/respect-website/cases/dumbo/video/mobile-ar.mp4",
+          "webm": "/respect-website/cases/dumbo/video/mobile-ar.webm",
+          "width": 390,
+          "height": 844,
+          "poster": "/respect-website/cases/dumbo/video/mobile-ar-poster.webp"
+        }
+      }
+    }
+  },
+  "notes": [],
+  "brand": {
+    "backgrounds": [
+      {
+        "c": "rgb(245, 246, 246)",
+        "w": 32394746
+      },
+      {
+        "c": "rgb(255, 215, 107)",
+        "w": 4544081
+      },
+      {
+        "c": "rgb(243, 237, 228)",
+        "w": 4334138
+      },
+      {
+        "c": "rgb(134, 206, 190)",
+        "w": 3372251
+      },
+      {
+        "c": "rgb(77, 169, 217)",
+        "w": 2244060
+      },
+      {
+        "c": "rgb(250, 213, 224)",
+        "w": 1950617
+      },
+      {
+        "c": "rgb(58, 60, 61)",
+        "w": 1563952
+      },
+      {
+        "c": "rgb(255, 255, 255)",
+        "w": 380862
+      }
+    ],
+    "text": [
+      {
+        "c": "rgb(58, 60, 61)",
+        "w": 5265
+      },
+      {
+        "c": "oklab(0.354609 -0.00211328 -0.00243139 / 0.85)",
+        "w": 1111
+      },
+      {
+        "c": "rgb(154, 52, 18)",
+        "w": 372
+      },
+      {
+        "c": "oklab(0.354609 -0.00211328 -0.00243139 / 0.8)",
+        "w": 284
+      },
+      {
+        "c": "oklab(0.999994 0.0000455678 0.0000200868 / 0.85)",
+        "w": 283
+      },
+      {
+        "c": "oklab(0.999994 0.0000455677 0.0000200868 / 0.6)",
+        "w": 204
+      }
+    ],
+    "buttons": [],
+    "header": "oklab(0.972379 -0.000974566 -0.000294864 / 0.9)",
+    "footer": "rgb(58, 60, 61)",
+    "fonts": {
+      "body": "\"Playpen Sans Arabic\", ui-rounded, system-ui, sans-serif",
+      "h1": "\"Playpen Sans Arabic\", ui-rounded, system-ui, sans-serif",
+      "h2": "\"Playpen Sans Arabic\", ui-rounded, system-ui, sans-serif",
+      "button": "\"Playpen Sans Arabic\", ui-rounded, system-ui, sans-serif"
+    },
+    "cssVars": {},
+    "logo": {
+      "type": "svg",
+      "markup": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-languages size-4\" aria-hidden=\"true\"><path d=\"m5 8 6 6\"></path><path d=\"m4 14 6-6 2-3\"></path><path d=\"M2 5h12\"></path><path d=\"M7 2h1\"></path><path d=\"m22 22-5-10-5 10\"></path><path d=\"M14 18h6\"></path></svg>"
+    }
+  },
+  "logo": "/respect-website/cases/dumbo/logo.svg"
+}

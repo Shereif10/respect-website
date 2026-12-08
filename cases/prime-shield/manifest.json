@@ -1,81 +1,399 @@
 {
   "slug": "prime-shield",
-  "source": "figma",
+  "source": "live",
   "locales": {
-    "main": {
+    "en": {
+      "url": "https://www.primeshield.com.sa/en/",
+      "title": "Prime Shield | Waterproofing, Contracting & Fit-Out, Riyadh",
       "desktop": {
         "full": [
           {
-            "src": "/respect-website/cases/prime-shield/desktop/main-full-01.webp",
-            "avif": "/respect-website/cases/prime-shield/desktop/main-full-01.avif",
+            "src": "/respect-website/cases/prime-shield/desktop/en-full-01.webp",
+            "avif": "/respect-website/cases/prime-shield/desktop/en-full-01.avif",
             "width": 1440,
-            "height": 4000
+            "height": 3000
           },
           {
-            "src": "/respect-website/cases/prime-shield/desktop/main-full-02.webp",
-            "avif": "/respect-website/cases/prime-shield/desktop/main-full-02.avif",
+            "src": "/respect-website/cases/prime-shield/desktop/en-full-02.webp",
+            "avif": "/respect-website/cases/prime-shield/desktop/en-full-02.avif",
             "width": 1440,
-            "height": 4000
+            "height": 3000
           },
           {
-            "src": "/respect-website/cases/prime-shield/desktop/main-full-03.webp",
-            "avif": "/respect-website/cases/prime-shield/desktop/main-full-03.avif",
+            "src": "/respect-website/cases/prime-shield/desktop/en-full-03.webp",
+            "avif": "/respect-website/cases/prime-shield/desktop/en-full-03.avif",
             "width": 1440,
-            "height": 4000
-          },
-          {
-            "src": "/respect-website/cases/prime-shield/desktop/main-full-04.webp",
-            "avif": "/respect-website/cases/prime-shield/desktop/main-full-04.avif",
-            "width": 1440,
-            "height": 4000
-          },
-          {
-            "src": "/respect-website/cases/prime-shield/desktop/main-full-05.webp",
-            "avif": "/respect-website/cases/prime-shield/desktop/main-full-05.avif",
-            "width": 1440,
-            "height": 4000
-          },
-          {
-            "src": "/respect-website/cases/prime-shield/desktop/main-full-06.webp",
-            "avif": "/respect-website/cases/prime-shield/desktop/main-full-06.avif",
-            "width": 1440,
-            "height": 4000
-          },
-          {
-            "src": "/respect-website/cases/prime-shield/desktop/main-full-07.webp",
-            "avif": "/respect-website/cases/prime-shield/desktop/main-full-07.avif",
-            "width": 1440,
-            "height": 4000
-          },
-          {
-            "src": "/respect-website/cases/prime-shield/desktop/main-full-08.webp",
-            "avif": "/respect-website/cases/prime-shield/desktop/main-full-08.avif",
-            "width": 1440,
-            "height": 234
+            "height": 80
           }
         ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/prime-shield/desktop/en-section-1.webp",
+            "avif": "/respect-website/cases/prime-shield/desktop/en-section-1.avif",
+            "width": 1440,
+            "height": 263
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/desktop/en-section-2.webp",
+            "avif": "/respect-website/cases/prime-shield/desktop/en-section-2.avif",
+            "width": 1440,
+            "height": 763
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/desktop/en-section-3.webp",
+            "avif": "/respect-website/cases/prime-shield/desktop/en-section-3.avif",
+            "width": 1440,
+            "height": 783
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/prime-shield/desktop/en-footer.webp",
+          "avif": "/respect-website/cases/prime-shield/desktop/en-footer.avif",
+          "width": 1440,
+          "height": 779
+        },
         "hero": {
-          "src": "/respect-website/cases/prime-shield/desktop/main-hero.webp",
-          "avif": "/respect-website/cases/prime-shield/desktop/main-hero.avif",
+          "src": "/respect-website/cases/prime-shield/desktop/en-hero.webp",
+          "avif": "/respect-website/cases/prime-shield/desktop/en-hero.avif",
           "width": 1440,
           "height": 810
+        }
+      },
+      "mobile": {
+        "full": [
+          {
+            "src": "/respect-website/cases/prime-shield/mobile/en-full-01.webp",
+            "avif": "/respect-website/cases/prime-shield/mobile/en-full-01.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/mobile/en-full-02.webp",
+            "avif": "/respect-website/cases/prime-shield/mobile/en-full-02.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/mobile/en-full-03.webp",
+            "avif": "/respect-website/cases/prime-shield/mobile/en-full-03.avif",
+            "width": 780,
+            "height": 3906
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/prime-shield/mobile/en-section-1.webp",
+            "avif": "/respect-website/cases/prime-shield/mobile/en-section-1.avif",
+            "width": 780,
+            "height": 1466
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/mobile/en-section-2.webp",
+            "avif": "/respect-website/cases/prime-shield/mobile/en-section-2.avif",
+            "width": 780,
+            "height": 2520
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/mobile/en-section-3.webp",
+            "avif": "/respect-website/cases/prime-shield/mobile/en-section-3.avif",
+            "width": 780,
+            "height": 2506
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/prime-shield/mobile/en-footer.webp",
+          "avif": "/respect-website/cases/prime-shield/mobile/en-footer.avif",
+          "width": 780,
+          "height": 3144
         },
-        "sections": []
+        "hero": {
+          "src": "/respect-website/cases/prime-shield/mobile/en-hero.webp",
+          "avif": "/respect-website/cases/prime-shield/mobile/en-hero.avif",
+          "width": 780,
+          "height": 1688
+        },
+        "menu": {
+          "src": "/respect-website/cases/prime-shield/mobile/en-menu.webp",
+          "avif": "/respect-website/cases/prime-shield/mobile/en-menu.avif",
+          "width": 780,
+          "height": 1688
+        }
       },
       "video": {
         "desktop": {
-          "mp4": "/respect-website/cases/prime-shield/video/desktop-main.mp4",
-          "webm": "/respect-website/cases/prime-shield/video/desktop-main.webm",
+          "mp4": "/respect-website/cases/prime-shield/video/desktop-en.mp4",
+          "webm": "/respect-website/cases/prime-shield/video/desktop-en.webm",
           "width": 1280,
           "height": 720,
-          "poster": "/respect-website/cases/prime-shield/video/desktop-main-poster.webp"
+          "poster": "/respect-website/cases/prime-shield/video/desktop-en-poster.webp"
+        },
+        "mobile": {
+          "mp4": "/respect-website/cases/prime-shield/video/mobile-en.mp4",
+          "webm": "/respect-website/cases/prime-shield/video/mobile-en.webm",
+          "width": 390,
+          "height": 844,
+          "poster": "/respect-website/cases/prime-shield/video/mobile-en-poster.webp"
+        }
+      }
+    },
+    "ar": {
+      "url": "https://www.primeshield.com.sa/",
+      "title": "برايم شيلد | عزل ومقاولات وتشطيبات وحماية المنشآت بالرياض",
+      "desktop": {
+        "full": [
+          {
+            "src": "/respect-website/cases/prime-shield/desktop/ar-full-01.webp",
+            "avif": "/respect-website/cases/prime-shield/desktop/ar-full-01.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/desktop/ar-full-02.webp",
+            "avif": "/respect-website/cases/prime-shield/desktop/ar-full-02.avif",
+            "width": 1440,
+            "height": 2939
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/prime-shield/desktop/ar-section-1.webp",
+            "avif": "/respect-website/cases/prime-shield/desktop/ar-section-1.avif",
+            "width": 1440,
+            "height": 763
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/desktop/ar-section-2.webp",
+            "avif": "/respect-website/cases/prime-shield/desktop/ar-section-2.avif",
+            "width": 1440,
+            "height": 767
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/desktop/ar-section-3.webp",
+            "avif": "/respect-website/cases/prime-shield/desktop/ar-section-3.avif",
+            "width": 1440,
+            "height": 650
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/prime-shield/desktop/ar-footer.webp",
+          "avif": "/respect-website/cases/prime-shield/desktop/ar-footer.avif",
+          "width": 1440,
+          "height": 763
+        },
+        "hero": {
+          "src": "/respect-website/cases/prime-shield/desktop/ar-hero.webp",
+          "avif": "/respect-website/cases/prime-shield/desktop/ar-hero.avif",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "mobile": {
+        "full": [
+          {
+            "src": "/respect-website/cases/prime-shield/mobile/ar-full-01.webp",
+            "avif": "/respect-website/cases/prime-shield/mobile/ar-full-01.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/mobile/ar-full-02.webp",
+            "avif": "/respect-website/cases/prime-shield/mobile/ar-full-02.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/mobile/ar-full-03.webp",
+            "avif": "/respect-website/cases/prime-shield/mobile/ar-full-03.avif",
+            "width": 780,
+            "height": 2766
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/prime-shield/mobile/ar-section-1.webp",
+            "avif": "/respect-website/cases/prime-shield/mobile/ar-section-1.avif",
+            "width": 780,
+            "height": 1306
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/mobile/ar-section-2.webp",
+            "avif": "/respect-website/cases/prime-shield/mobile/ar-section-2.avif",
+            "width": 780,
+            "height": 2337
+          },
+          {
+            "src": "/respect-website/cases/prime-shield/mobile/ar-section-3.webp",
+            "avif": "/respect-website/cases/prime-shield/mobile/ar-section-3.avif",
+            "width": 780,
+            "height": 2506
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/prime-shield/mobile/ar-footer.webp",
+          "avif": "/respect-website/cases/prime-shield/mobile/ar-footer.avif",
+          "width": 780,
+          "height": 3144
+        },
+        "hero": {
+          "src": "/respect-website/cases/prime-shield/mobile/ar-hero.webp",
+          "avif": "/respect-website/cases/prime-shield/mobile/ar-hero.avif",
+          "width": 780,
+          "height": 1688
+        },
+        "menu": {
+          "src": "/respect-website/cases/prime-shield/mobile/ar-menu.webp",
+          "avif": "/respect-website/cases/prime-shield/mobile/ar-menu.avif",
+          "width": 780,
+          "height": 1688
+        }
+      },
+      "video": {
+        "desktop": {
+          "mp4": "/respect-website/cases/prime-shield/video/desktop-ar.mp4",
+          "webm": "/respect-website/cases/prime-shield/video/desktop-ar.webm",
+          "width": 1280,
+          "height": 720,
+          "poster": "/respect-website/cases/prime-shield/video/desktop-ar-poster.webp"
+        },
+        "mobile": {
+          "mp4": "/respect-website/cases/prime-shield/video/mobile-ar.mp4",
+          "webm": "/respect-website/cases/prime-shield/video/mobile-ar.webm",
+          "width": 390,
+          "height": 844,
+          "poster": "/respect-website/cases/prime-shield/video/mobile-ar-poster.webp"
         }
       }
     }
   },
-  "notes": [
-    "Figma fallback (no live site): desktop only, video is a pan over the full-page design"
-  ],
-  "brand": null,
-  "logo": null
+  "notes": [],
+  "brand": {
+    "backgrounds": [
+      {
+        "c": "rgb(10, 20, 36)",
+        "w": 21300150
+      },
+      {
+        "c": "rgb(13, 26, 48)",
+        "w": 5205180
+      },
+      {
+        "c": "rgb(244, 241, 234)",
+        "w": 2626200
+      },
+      {
+        "c": "rgb(11, 22, 38)",
+        "w": 305578
+      },
+      {
+        "c": "rgb(5, 10, 20)",
+        "w": 124256
+      },
+      {
+        "c": "rgba(10, 20, 36, 0.56)",
+        "w": 106969
+      },
+      {
+        "c": "rgba(255, 255, 255, 0.06)",
+        "w": 98558
+      },
+      {
+        "c": "rgb(225, 228, 40)",
+        "w": 16390
+      }
+    ],
+    "text": [
+      {
+        "c": "rgb(227, 234, 245)",
+        "w": 2846
+      },
+      {
+        "c": "rgb(213, 223, 236)",
+        "w": 2492
+      },
+      {
+        "c": "rgb(180, 195, 216)",
+        "w": 1938
+      },
+      {
+        "c": "rgb(244, 247, 251)",
+        "w": 1915
+      },
+      {
+        "c": "rgb(232, 238, 247)",
+        "w": 604
+      },
+      {
+        "c": "rgb(51, 65, 90)",
+        "w": 424
+      }
+    ],
+    "buttons": [
+      {
+        "c": "rgba(255, 255, 255, 0.06)",
+        "w": 16
+      },
+      {
+        "c": "rgba(255, 255, 255, 0.04)",
+        "w": 10
+      },
+      {
+        "c": "rgba(255, 255, 255, 0.05)",
+        "w": 8
+      },
+      {
+        "c": "rgba(10, 20, 36, 0.85)",
+        "w": 2
+      }
+    ],
+    "header": "rgba(0, 0, 0, 0)",
+    "footer": "rgba(0, 0, 0, 0)",
+    "fonts": {
+      "body": "Inter, \"IBM Plex Sans Arabic\", \"Segoe UI\", system-ui, -apple-system, sans-serif",
+      "h1": "Alexandria, Inter, \"Segoe UI\", system-ui, -apple-system, sans-serif",
+      "h2": "Alexandria, Inter, \"Segoe UI\", system-ui, -apple-system, sans-serif",
+      "button": "Inter, \"IBM Plex Sans Arabic\", \"Segoe UI\", system-ui, -apple-system, sans-serif"
+    },
+    "cssVars": {
+      "--ps-night-0": "#070F1C",
+      "--ps-night-1": "#0A1424",
+      "--ps-night-2": "#10203A",
+      "--ps-night-3": "#182D4E",
+      "--ps-steel": "#2B3F5E",
+      "--ps-text": "#F4F7FB",
+      "--ps-lead": "#D5DFEC",
+      "--ps-lime": "#E1E428",
+      "--ps-volt": "#FDFD18",
+      "--ps-lime-soft": "#F2F48A",
+      "--ps-teal": "#2FD3C6",
+      "--ps-sky": "#38B6FF",
+      "--ps-amber": "#FFB547",
+      "--ps-on-lime": "#0A0F05",
+      "--ps-stone-0": "#F4F1EA",
+      "--ps-stone-1": "#EAE5DA",
+      "--ps-ink": "#0E1726",
+      "--ps-ink-2": "#33415A",
+      "--ps-muted-night": "#B4C3D8",
+      "--ps-muted-night-2": "#8FA3BF",
+      "--dw-concrete": "#8FA3BF",
+      "--dw-water": "rgba(56,182,255,.7)",
+      "--glass-bd": "rgba(255,255,255,.14)",
+      "--glass-bd-hover": "rgba(255,255,255,.24)",
+      "--ps-graphite-2": "#22385C",
+      "--ps-lime-hi": "#EEF15A",
+      "--ps-lime-deep": "#B9BC12",
+      "--ps-danger": "#FF7B6E",
+      "--ps-ok": "#6FD49A",
+      "--lime-2": "#C9E21F",
+      "--paper-hi": "#FFFFFF",
+      "--ink-3": "#4A5873",
+      "--ink-line": "rgba(14,23,38,.13)",
+      "--rain-color": "#C8DAFF",
+      "--splash-color": "#E6F0FF"
+    },
+    "logo": {
+      "type": "img",
+      "src": "https://www.primeshield.com.sa/assets/img/mq/manufacturer-logo-materials-used-10.webp"
+    }
+  },
+  "logo": "/respect-website/cases/prime-shield/logo.webp"
 }
