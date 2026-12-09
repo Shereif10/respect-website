@@ -1,0 +1,30 @@
+{
+  "social": [
+    {
+      "src": "/cases/axis/drive/post-01.webp",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "src": "/cases/axis/drive/post-02.webp",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "src": "/cases/axis/drive/post-03.webp",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "src": "/cases/axis/drive/post-04.webp",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "src": "/cases/axis/drive/post-05.webp",
+      "width": 1080,
+      "height": 1350
+    }
+  ],
+  "brand": null
+}
