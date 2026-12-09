@@ -574,4 +574,60 @@
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
+<url>
+<loc>https://shereif10.github.io/respect-website/en/work/zamna/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://shereif10.github.io/respect-website/en/work/zamna/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/zamna/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/zamna/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://shereif10.github.io/respect-website/en/work/zamna/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/zamna/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://shereif10.github.io/respect-website/en/work/pharma-event/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://shereif10.github.io/respect-website/en/work/pharma-event/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/pharma-event/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/pharma-event/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://shereif10.github.io/respect-website/en/work/pharma-event/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/pharma-event/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://shereif10.github.io/respect-website/en/work/production-lab-gouna/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://shereif10.github.io/respect-website/en/work/production-lab-gouna/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/production-lab-gouna/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/production-lab-gouna/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://shereif10.github.io/respect-website/en/work/production-lab-gouna/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/production-lab-gouna/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://shereif10.github.io/respect-website/en/work/ceramica/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://shereif10.github.io/respect-website/en/work/ceramica/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/ceramica/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/ceramica/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://shereif10.github.io/respect-website/en/work/ceramica/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/ceramica/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
 </urlset>
