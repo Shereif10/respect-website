@@ -1,0 +1,341 @@
+{
+  "fitrah-academy": {
+    "width": 975,
+    "height": 32768,
+    "slices": [
+      {
+        "src": "/media/screens/fitrah-academy/01.webp",
+        "width": 975,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/fitrah-academy/02.webp",
+        "width": 975,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/fitrah-academy/03.webp",
+        "width": 975,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/fitrah-academy/04.webp",
+        "width": 975,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/fitrah-academy/05.webp",
+        "width": 975,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/fitrah-academy/06.webp",
+        "width": 975,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/fitrah-academy/07.webp",
+        "width": 975,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/fitrah-academy/08.webp",
+        "width": 975,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/fitrah-academy/09.webp",
+        "width": 975,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/fitrah-academy/10.webp",
+        "width": 975,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/fitrah-academy/11.webp",
+        "width": 975,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/fitrah-academy/12.webp",
+        "width": 975,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/fitrah-academy/13.webp",
+        "width": 975,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/fitrah-academy/14.webp",
+        "width": 975,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/fitrah-academy/15.webp",
+        "width": 975,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/fitrah-academy/16.webp",
+        "width": 975,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/fitrah-academy/17.webp",
+        "width": 975,
+        "height": 768
+      }
+    ],
+    "hero": {
+      "src": "/media/work/fitrah-academy-hero.webp",
+      "width": 975,
+      "height": 548
+    }
+  },
+  "prime-shield": {
+    "width": 1440,
+    "height": 28234,
+    "slices": [
+      {
+        "src": "/media/screens/prime-shield/01.webp",
+        "width": 1440,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/prime-shield/02.webp",
+        "width": 1440,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/prime-shield/03.webp",
+        "width": 1440,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/prime-shield/04.webp",
+        "width": 1440,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/prime-shield/05.webp",
+        "width": 1440,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/prime-shield/06.webp",
+        "width": 1440,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/prime-shield/07.webp",
+        "width": 1440,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/prime-shield/08.webp",
+        "width": 1440,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/prime-shield/09.webp",
+        "width": 1440,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/prime-shield/10.webp",
+        "width": 1440,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/prime-shield/11.webp",
+        "width": 1440,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/prime-shield/12.webp",
+        "width": 1440,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/prime-shield/13.webp",
+        "width": 1440,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/prime-shield/14.webp",
+        "width": 1440,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/prime-shield/15.webp",
+        "width": 1440,
+        "height": 234
+      }
+    ],
+    "hero": {
+      "src": "/media/work/prime-shield-hero.webp",
+      "width": 1440,
+      "height": 810
+    }
+  },
+  "rowad-al-qimma": {
+    "width": 899,
+    "height": 32768,
+    "slices": [
+      {
+        "src": "/media/screens/rowad-al-qimma/01.webp",
+        "width": 899,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/rowad-al-qimma/02.webp",
+        "width": 899,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/rowad-al-qimma/03.webp",
+        "width": 899,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/rowad-al-qimma/04.webp",
+        "width": 899,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/rowad-al-qimma/05.webp",
+        "width": 899,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/rowad-al-qimma/06.webp",
+        "width": 899,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/rowad-al-qimma/07.webp",
+        "width": 899,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/rowad-al-qimma/08.webp",
+        "width": 899,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/rowad-al-qimma/09.webp",
+        "width": 899,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/rowad-al-qimma/10.webp",
+        "width": 899,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/rowad-al-qimma/11.webp",
+        "width": 899,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/rowad-al-qimma/12.webp",
+        "width": 899,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/rowad-al-qimma/13.webp",
+        "width": 899,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/rowad-al-qimma/14.webp",
+        "width": 899,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/rowad-al-qimma/15.webp",
+        "width": 899,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/rowad-al-qimma/16.webp",
+        "width": 899,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/rowad-al-qimma/17.webp",
+        "width": 899,
+        "height": 768
+      }
+    ],
+    "hero": {
+      "src": "/media/work/rowad-al-qimma-hero.webp",
+      "width": 899,
+      "height": 506
+    }
+  },
+  "soun": {
+    "width": 1441,
+    "height": 18985,
+    "slices": [
+      {
+        "src": "/media/screens/soun/01.webp",
+        "width": 1441,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/soun/02.webp",
+        "width": 1441,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/soun/03.webp",
+        "width": 1441,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/soun/04.webp",
+        "width": 1441,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/soun/05.webp",
+        "width": 1441,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/soun/06.webp",
+        "width": 1441,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/soun/07.webp",
+        "width": 1441,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/soun/08.webp",
+        "width": 1441,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/soun/09.webp",
+        "width": 1441,
+        "height": 2000
+      },
+      {
+        "src": "/media/screens/soun/10.webp",
+        "width": 1441,
+        "height": 985
+      }
+    ],
+    "hero": {
+      "src": "/media/work/soun-hero.webp",
+      "width": 1441,
+      "height": 811
+    }
+  }
+}

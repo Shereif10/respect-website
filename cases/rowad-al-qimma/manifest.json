@@ -1,0 +1,357 @@
+{
+  "slug": "rowad-al-qimma",
+  "source": "live",
+  "locales": {
+    "en": {
+      "url": "https://rowadalqimma.com/en",
+      "title": "Rowad Al Qimma | رواد القمة",
+      "desktop": {
+        "full": [
+          {
+            "src": "/cases/rowad-al-qimma/desktop/en-full-01.webp",
+            "avif": "/cases/rowad-al-qimma/desktop/en-full-01.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/cases/rowad-al-qimma/desktop/en-full-02.webp",
+            "avif": "/cases/rowad-al-qimma/desktop/en-full-02.avif",
+            "width": 1440,
+            "height": 2639
+          }
+        ],
+        "sections": [
+          {
+            "src": "/cases/rowad-al-qimma/desktop/en-section-1.webp",
+            "avif": "/cases/rowad-al-qimma/desktop/en-section-1.avif",
+            "width": 1440,
+            "height": 488
+          },
+          {
+            "src": "/cases/rowad-al-qimma/desktop/en-section-2.webp",
+            "avif": "/cases/rowad-al-qimma/desktop/en-section-2.avif",
+            "width": 1440,
+            "height": 470
+          },
+          {
+            "src": "/cases/rowad-al-qimma/desktop/en-section-3.webp",
+            "avif": "/cases/rowad-al-qimma/desktop/en-section-3.avif",
+            "width": 1440,
+            "height": 527
+          }
+        ],
+        "footer": {
+          "src": "/cases/rowad-al-qimma/desktop/en-footer.webp",
+          "avif": "/cases/rowad-al-qimma/desktop/en-footer.avif",
+          "width": 1440,
+          "height": 356
+        },
+        "hero": {
+          "src": "/cases/rowad-al-qimma/desktop/en-hero.webp",
+          "avif": "/cases/rowad-al-qimma/desktop/en-hero.avif",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "mobile": {
+        "full": [
+          {
+            "src": "/cases/rowad-al-qimma/mobile/en-full-01.webp",
+            "avif": "/cases/rowad-al-qimma/mobile/en-full-01.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/cases/rowad-al-qimma/mobile/en-full-02.webp",
+            "avif": "/cases/rowad-al-qimma/mobile/en-full-02.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/cases/rowad-al-qimma/mobile/en-full-03.webp",
+            "avif": "/cases/rowad-al-qimma/mobile/en-full-03.avif",
+            "width": 780,
+            "height": 650
+          }
+        ],
+        "sections": [
+          {
+            "src": "/cases/rowad-al-qimma/mobile/en-section-1.webp",
+            "avif": "/cases/rowad-al-qimma/mobile/en-section-1.avif",
+            "width": 780,
+            "height": 1456
+          },
+          {
+            "src": "/cases/rowad-al-qimma/mobile/en-section-2.webp",
+            "avif": "/cases/rowad-al-qimma/mobile/en-section-2.avif",
+            "width": 780,
+            "height": 2011
+          },
+          {
+            "src": "/cases/rowad-al-qimma/mobile/en-section-3.webp",
+            "avif": "/cases/rowad-al-qimma/mobile/en-section-3.avif",
+            "width": 780,
+            "height": 1286
+          }
+        ],
+        "footer": {
+          "src": "/cases/rowad-al-qimma/mobile/en-footer.webp",
+          "avif": "/cases/rowad-al-qimma/mobile/en-footer.avif",
+          "width": 780,
+          "height": 1937
+        },
+        "hero": {
+          "src": "/cases/rowad-al-qimma/mobile/en-hero.webp",
+          "avif": "/cases/rowad-al-qimma/mobile/en-hero.avif",
+          "width": 780,
+          "height": 1688
+        },
+        "menu": {
+          "src": "/cases/rowad-al-qimma/mobile/en-menu.webp",
+          "avif": "/cases/rowad-al-qimma/mobile/en-menu.avif",
+          "width": 780,
+          "height": 1688
+        }
+      },
+      "video": {
+        "desktop": {
+          "mp4": "/cases/rowad-al-qimma/video/desktop-en.mp4",
+          "webm": "/cases/rowad-al-qimma/video/desktop-en.webm",
+          "width": 1280,
+          "height": 720,
+          "poster": "/cases/rowad-al-qimma/video/desktop-en-poster.webp"
+        },
+        "mobile": {
+          "mp4": "/cases/rowad-al-qimma/video/mobile-en.mp4",
+          "webm": "/cases/rowad-al-qimma/video/mobile-en.webm",
+          "width": 390,
+          "height": 844,
+          "poster": "/cases/rowad-al-qimma/video/mobile-en-poster.webp"
+        }
+      }
+    },
+    "ar": {
+      "url": "https://rowadalqimma.com/ar",
+      "title": "Rowad Al Qimma | رواد القمة",
+      "desktop": {
+        "full": [
+          {
+            "src": "/cases/rowad-al-qimma/desktop/ar-full-01.webp",
+            "avif": "/cases/rowad-al-qimma/desktop/ar-full-01.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/cases/rowad-al-qimma/desktop/ar-full-02.webp",
+            "avif": "/cases/rowad-al-qimma/desktop/ar-full-02.avif",
+            "width": 1440,
+            "height": 2582
+          }
+        ],
+        "sections": [
+          {
+            "src": "/cases/rowad-al-qimma/desktop/ar-section-1.webp",
+            "avif": "/cases/rowad-al-qimma/desktop/ar-section-1.avif",
+            "width": 1440,
+            "height": 488
+          },
+          {
+            "src": "/cases/rowad-al-qimma/desktop/ar-section-2.webp",
+            "avif": "/cases/rowad-al-qimma/desktop/ar-section-2.avif",
+            "width": 1440,
+            "height": 452
+          },
+          {
+            "src": "/cases/rowad-al-qimma/desktop/ar-section-3.webp",
+            "avif": "/cases/rowad-al-qimma/desktop/ar-section-3.avif",
+            "width": 1440,
+            "height": 527
+          }
+        ],
+        "footer": {
+          "src": "/cases/rowad-al-qimma/desktop/ar-footer.webp",
+          "avif": "/cases/rowad-al-qimma/desktop/ar-footer.avif",
+          "width": 1440,
+          "height": 356
+        },
+        "hero": {
+          "src": "/cases/rowad-al-qimma/desktop/ar-hero.webp",
+          "avif": "/cases/rowad-al-qimma/desktop/ar-hero.avif",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "mobile": {
+        "full": [
+          {
+            "src": "/cases/rowad-al-qimma/mobile/ar-full-01.webp",
+            "avif": "/cases/rowad-al-qimma/mobile/ar-full-01.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/cases/rowad-al-qimma/mobile/ar-full-02.webp",
+            "avif": "/cases/rowad-al-qimma/mobile/ar-full-02.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/cases/rowad-al-qimma/mobile/ar-full-03.webp",
+            "avif": "/cases/rowad-al-qimma/mobile/ar-full-03.avif",
+            "width": 780,
+            "height": 2
+          }
+        ],
+        "sections": [
+          {
+            "src": "/cases/rowad-al-qimma/mobile/ar-section-1.webp",
+            "avif": "/cases/rowad-al-qimma/mobile/ar-section-1.avif",
+            "width": 780,
+            "height": 1456
+          },
+          {
+            "src": "/cases/rowad-al-qimma/mobile/ar-section-2.webp",
+            "avif": "/cases/rowad-al-qimma/mobile/ar-section-2.avif",
+            "width": 780,
+            "height": 1831
+          },
+          {
+            "src": "/cases/rowad-al-qimma/mobile/ar-section-3.webp",
+            "avif": "/cases/rowad-al-qimma/mobile/ar-section-3.avif",
+            "width": 780,
+            "height": 1216
+          }
+        ],
+        "footer": {
+          "src": "/cases/rowad-al-qimma/mobile/ar-footer.webp",
+          "avif": "/cases/rowad-al-qimma/mobile/ar-footer.avif",
+          "width": 780,
+          "height": 1937
+        },
+        "hero": {
+          "src": "/cases/rowad-al-qimma/mobile/ar-hero.webp",
+          "avif": "/cases/rowad-al-qimma/mobile/ar-hero.avif",
+          "width": 780,
+          "height": 1688
+        },
+        "menu": {
+          "src": "/cases/rowad-al-qimma/mobile/ar-menu.webp",
+          "avif": "/cases/rowad-al-qimma/mobile/ar-menu.avif",
+          "width": 780,
+          "height": 1688
+        }
+      },
+      "video": {
+        "desktop": {
+          "mp4": "/cases/rowad-al-qimma/video/desktop-ar.mp4",
+          "webm": "/cases/rowad-al-qimma/video/desktop-ar.webm",
+          "width": 1280,
+          "height": 720,
+          "poster": "/cases/rowad-al-qimma/video/desktop-ar-poster.webp"
+        },
+        "mobile": {
+          "mp4": "/cases/rowad-al-qimma/video/mobile-ar.mp4",
+          "webm": "/cases/rowad-al-qimma/video/mobile-ar.webm",
+          "width": 390,
+          "height": 844,
+          "poster": "/cases/rowad-al-qimma/video/mobile-ar-poster.webp"
+        }
+      }
+    }
+  },
+  "notes": [],
+  "brand": {
+    "backgrounds": [
+      {
+        "c": "rgb(20, 38, 61)",
+        "w": 41531722
+      },
+      {
+        "c": "rgba(39, 53, 76, 0.698)",
+        "w": 3665291
+      },
+      {
+        "c": "rgba(0, 19, 42, 0.25)",
+        "w": 2073600
+      },
+      {
+        "c": "rgb(16, 35, 61)",
+        "w": 454947
+      },
+      {
+        "c": "rgb(185, 199, 228)",
+        "w": 370944
+      },
+      {
+        "c": "rgb(36, 52, 77)",
+        "w": 331776
+      },
+      {
+        "c": "rgb(39, 53, 76)",
+        "w": 236530
+      },
+      {
+        "c": "rgba(255, 255, 255, 0.1)",
+        "w": 39965
+      }
+    ],
+    "text": [
+      {
+        "c": "rgba(255, 255, 255, 0.55)",
+        "w": 1195
+      },
+      {
+        "c": "rgb(255, 255, 255)",
+        "w": 852
+      },
+      {
+        "c": "rgb(190, 193, 196)",
+        "w": 413
+      },
+      {
+        "c": "rgb(239, 240, 241)",
+        "w": 236
+      },
+      {
+        "c": "rgba(255, 255, 255, 0.85)",
+        "w": 215
+      },
+      {
+        "c": "rgba(255, 255, 255, 0.8)",
+        "w": 192
+      }
+    ],
+    "buttons": [
+      {
+        "c": "rgb(36, 52, 77)",
+        "w": 4
+      },
+      {
+        "c": "rgba(39, 53, 76, 0.698)",
+        "w": 3
+      },
+      {
+        "c": "rgba(235, 241, 255, 0.1)",
+        "w": 1
+      },
+      {
+        "c": "rgba(255, 255, 255, 0.1)",
+        "w": 1
+      }
+    ],
+    "header": "rgba(0, 0, 0, 0)",
+    "footer": "rgba(0, 0, 0, 0)",
+    "fonts": {
+      "body": "__ibmPlex_f19d9c, __ibmPlex_Fallback_f19d9c, sans-serif",
+      "h1": "__ibmPlex_f19d9c, __ibmPlex_Fallback_f19d9c, sans-serif",
+      "h2": "__ibmPlex_f19d9c, __ibmPlex_Fallback_f19d9c, sans-serif",
+      "button": "__ibmPlex_f19d9c, __ibmPlex_Fallback_f19d9c, sans-serif"
+    },
+    "cssVars": {},
+    "logo": {
+      "type": "img",
+      "src": "https://rowadalqimma.com/assets/logoAbout.png"
+    }
+  },
+  "logo": "/cases/rowad-al-qimma/logo.png"
+}

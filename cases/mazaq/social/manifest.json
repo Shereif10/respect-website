@@ -1,0 +1,39 @@
+{
+  "banner": {
+    "src": "/cases/mazaq/social/banner.webp",
+    "width": 1283,
+    "height": 541
+  },
+  "posts": [
+    {
+      "src": "/cases/mazaq/social/post-01.webp",
+      "width": 400,
+      "height": 501
+    },
+    {
+      "src": "/cases/mazaq/social/post-02.webp",
+      "width": 401,
+      "height": 501
+    },
+    {
+      "src": "/cases/mazaq/social/post-03.webp",
+      "width": 402,
+      "height": 501
+    },
+    {
+      "src": "/cases/mazaq/social/post-04.webp",
+      "width": 400,
+      "height": 501
+    },
+    {
+      "src": "/cases/mazaq/social/post-05.webp",
+      "width": 402,
+      "height": 501
+    },
+    {
+      "src": "/cases/mazaq/social/post-06.webp",
+      "width": 401,
+      "height": 501
+    }
+  ]
+}

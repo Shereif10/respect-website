@@ -1,0 +1,61 @@
+{
+  "logo": {
+    "src": "/cases/add-mix/brand/logo.webp",
+    "width": 1401,
+    "height": 901
+  },
+  "system": [
+    {
+      "src": "/cases/add-mix/brand/system-01.webp",
+      "width": 1401,
+      "height": 590
+    },
+    {
+      "src": "/cases/add-mix/brand/system-02.webp",
+      "width": 1401,
+      "height": 901
+    },
+    {
+      "src": "/cases/add-mix/brand/system-03.webp",
+      "width": 1401,
+      "height": 601
+    }
+  ],
+  "applications": [
+    {
+      "src": "/cases/add-mix/brand/app-01.webp",
+      "width": 1401,
+      "height": 901
+    },
+    {
+      "src": "/cases/add-mix/brand/app-02.webp",
+      "width": 1401,
+      "height": 901
+    },
+    {
+      "src": "/cases/add-mix/brand/app-03.webp",
+      "width": 1401,
+      "height": 901
+    },
+    {
+      "src": "/cases/add-mix/brand/app-04.webp",
+      "width": 1401,
+      "height": 901
+    },
+    {
+      "src": "/cases/add-mix/brand/app-05.webp",
+      "width": 1401,
+      "height": 901
+    },
+    {
+      "src": "/cases/add-mix/brand/app-06.webp",
+      "width": 1401,
+      "height": 901
+    },
+    {
+      "src": "/cases/add-mix/brand/app-07.webp",
+      "width": 1401,
+      "height": 901
+    }
+  ]
+}

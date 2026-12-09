@@ -1,0 +1,370 @@
+{
+  "slug": "soun",
+  "source": "live",
+  "locales": {
+    "ar": {
+      "url": "https://soun-theta.vercel.app/",
+      "title": "Home | SOUN",
+      "desktop": {
+        "full": [
+          {
+            "src": "/cases/soun/desktop/ar-full-01.webp",
+            "avif": "/cases/soun/desktop/ar-full-01.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/cases/soun/desktop/ar-full-02.webp",
+            "avif": "/cases/soun/desktop/ar-full-02.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/cases/soun/desktop/ar-full-03.webp",
+            "avif": "/cases/soun/desktop/ar-full-03.avif",
+            "width": 1440,
+            "height": 1441
+          }
+        ],
+        "sections": [
+          {
+            "src": "/cases/soun/desktop/ar-section-1.webp",
+            "avif": "/cases/soun/desktop/ar-section-1.avif",
+            "width": 1440,
+            "height": 441
+          },
+          {
+            "src": "/cases/soun/desktop/ar-section-2.webp",
+            "avif": "/cases/soun/desktop/ar-section-2.avif",
+            "width": 1440,
+            "height": 1397
+          },
+          {
+            "src": "/cases/soun/desktop/ar-section-3.webp",
+            "avif": "/cases/soun/desktop/ar-section-3.avif",
+            "width": 1440,
+            "height": 288
+          }
+        ],
+        "footer": {
+          "src": "/cases/soun/desktop/ar-footer.webp",
+          "avif": "/cases/soun/desktop/ar-footer.avif",
+          "width": 1440,
+          "height": 597
+        },
+        "hero": {
+          "src": "/cases/soun/desktop/ar-hero.webp",
+          "avif": "/cases/soun/desktop/ar-hero.avif",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "mobile": {
+        "full": [
+          {
+            "src": "/cases/soun/mobile/ar-full-01.webp",
+            "avif": "/cases/soun/mobile/ar-full-01.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/cases/soun/mobile/ar-full-02.webp",
+            "avif": "/cases/soun/mobile/ar-full-02.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/cases/soun/mobile/ar-full-03.webp",
+            "avif": "/cases/soun/mobile/ar-full-03.avif",
+            "width": 780,
+            "height": 7930
+          }
+        ],
+        "sections": [
+          {
+            "src": "/cases/soun/mobile/ar-section-1.webp",
+            "avif": "/cases/soun/mobile/ar-section-1.avif",
+            "width": 780,
+            "height": 2020
+          },
+          {
+            "src": "/cases/soun/mobile/ar-section-2.webp",
+            "avif": "/cases/soun/mobile/ar-section-2.avif",
+            "width": 780,
+            "height": 4291
+          },
+          {
+            "src": "/cases/soun/mobile/ar-section-3.webp",
+            "avif": "/cases/soun/mobile/ar-section-3.avif",
+            "width": 780,
+            "height": 1148
+          }
+        ],
+        "footer": {
+          "src": "/cases/soun/mobile/ar-footer.webp",
+          "avif": "/cases/soun/mobile/ar-footer.avif",
+          "width": 780,
+          "height": 2392
+        },
+        "hero": {
+          "src": "/cases/soun/mobile/ar-hero.webp",
+          "avif": "/cases/soun/mobile/ar-hero.avif",
+          "width": 780,
+          "height": 1688
+        },
+        "menu": {
+          "src": "/cases/soun/mobile/ar-menu.webp",
+          "avif": "/cases/soun/mobile/ar-menu.avif",
+          "width": 780,
+          "height": 1688
+        }
+      },
+      "video": {
+        "desktop": {
+          "mp4": "/cases/soun/video/desktop-ar.mp4",
+          "webm": "/cases/soun/video/desktop-ar.webm",
+          "width": 1280,
+          "height": 720,
+          "poster": "/cases/soun/video/desktop-ar-poster.webp"
+        },
+        "mobile": {
+          "mp4": "/cases/soun/video/mobile-ar.mp4",
+          "webm": "/cases/soun/video/mobile-ar.webm",
+          "width": 390,
+          "height": 844,
+          "poster": "/cases/soun/video/mobile-ar-poster.webp"
+        }
+      }
+    },
+    "en": {
+      "url": "https://soun-theta.vercel.app/",
+      "title": "Home | SOUN",
+      "desktop": {
+        "full": [
+          {
+            "src": "/cases/soun/desktop/en-full-01.webp",
+            "avif": "/cases/soun/desktop/en-full-01.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/cases/soun/desktop/en-full-02.webp",
+            "avif": "/cases/soun/desktop/en-full-02.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/cases/soun/desktop/en-full-03.webp",
+            "avif": "/cases/soun/desktop/en-full-03.avif",
+            "width": 1440,
+            "height": 1580
+          }
+        ],
+        "sections": [
+          {
+            "src": "/cases/soun/desktop/en-section-1.webp",
+            "avif": "/cases/soun/desktop/en-section-1.avif",
+            "width": 1440,
+            "height": 466
+          },
+          {
+            "src": "/cases/soun/desktop/en-section-2.webp",
+            "avif": "/cases/soun/desktop/en-section-2.avif",
+            "width": 1440,
+            "height": 1452
+          },
+          {
+            "src": "/cases/soun/desktop/en-section-3.webp",
+            "avif": "/cases/soun/desktop/en-section-3.avif",
+            "width": 1440,
+            "height": 288
+          }
+        ],
+        "footer": {
+          "src": "/cases/soun/desktop/en-footer.webp",
+          "avif": "/cases/soun/desktop/en-footer.avif",
+          "width": 1440,
+          "height": 597
+        },
+        "hero": {
+          "src": "/cases/soun/desktop/en-hero.webp",
+          "avif": "/cases/soun/desktop/en-hero.avif",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "mobile": {
+        "full": [
+          {
+            "src": "/cases/soun/mobile/en-full-01.webp",
+            "avif": "/cases/soun/mobile/en-full-01.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/cases/soun/mobile/en-full-02.webp",
+            "avif": "/cases/soun/mobile/en-full-02.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/cases/soun/mobile/en-full-03.webp",
+            "avif": "/cases/soun/mobile/en-full-03.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/cases/soun/mobile/en-full-04.webp",
+            "avif": "/cases/soun/mobile/en-full-04.avif",
+            "width": 780,
+            "height": 664
+          }
+        ],
+        "sections": [
+          {
+            "src": "/cases/soun/mobile/en-section-1.webp",
+            "avif": "/cases/soun/mobile/en-section-1.avif",
+            "width": 780,
+            "height": 2116
+          },
+          {
+            "src": "/cases/soun/mobile/en-section-2.webp",
+            "avif": "/cases/soun/mobile/en-section-2.avif",
+            "width": 780,
+            "height": 2181
+          },
+          {
+            "src": "/cases/soun/mobile/en-section-3.webp",
+            "avif": "/cases/soun/mobile/en-section-3.avif",
+            "width": 780,
+            "height": 2353
+          }
+        ],
+        "footer": {
+          "src": "/cases/soun/mobile/en-footer.webp",
+          "avif": "/cases/soun/mobile/en-footer.avif",
+          "width": 780,
+          "height": 2392
+        },
+        "hero": {
+          "src": "/cases/soun/mobile/en-hero.webp",
+          "avif": "/cases/soun/mobile/en-hero.avif",
+          "width": 780,
+          "height": 1688
+        },
+        "menu": {
+          "src": "/cases/soun/mobile/en-menu.webp",
+          "avif": "/cases/soun/mobile/en-menu.avif",
+          "width": 780,
+          "height": 1688
+        }
+      },
+      "video": {
+        "desktop": {
+          "mp4": "/cases/soun/video/desktop-en.mp4",
+          "webm": "/cases/soun/video/desktop-en.webm",
+          "width": 1280,
+          "height": 720,
+          "poster": "/cases/soun/video/desktop-en-poster.webp"
+        },
+        "mobile": {
+          "mp4": "/cases/soun/video/mobile-en.mp4",
+          "webm": "/cases/soun/video/mobile-en.webm",
+          "width": 390,
+          "height": 844,
+          "poster": "/cases/soun/video/mobile-en-poster.webp"
+        }
+      }
+    }
+  },
+  "notes": [],
+  "brand": {
+    "backgrounds": [
+      {
+        "c": "rgb(200, 193, 161)",
+        "w": 21897807
+      },
+      {
+        "c": "rgb(47, 58, 55)",
+        "w": 10217466
+      },
+      {
+        "c": "rgba(47, 58, 55, 0.898)",
+        "w": 944640
+      },
+      {
+        "c": "rgb(78, 96, 90)",
+        "w": 497664
+      },
+      {
+        "c": "rgba(78, 96, 90, 0.32)",
+        "w": 344064
+      },
+      {
+        "c": "rgb(255, 255, 255)",
+        "w": 7863
+      },
+      {
+        "c": "rgba(255, 255, 255, 0.08)",
+        "w": 5484
+      },
+      {
+        "c": "rgba(255, 255, 255, 0.15)",
+        "w": 1116
+      }
+    ],
+    "text": [
+      {
+        "c": "rgb(200, 193, 161)",
+        "w": 2319
+      },
+      {
+        "c": "rgb(47, 58, 55)",
+        "w": 626
+      },
+      {
+        "c": "rgb(238, 238, 238)",
+        "w": 564
+      },
+      {
+        "c": "rgb(240, 235, 224)",
+        "w": 390
+      },
+      {
+        "c": "rgb(254, 254, 254)",
+        "w": 316
+      },
+      {
+        "c": "rgb(57, 62, 60)",
+        "w": 224
+      }
+    ],
+    "buttons": [
+      {
+        "c": "rgb(47, 58, 55)",
+        "w": 3
+      },
+      {
+        "c": "rgb(255, 255, 255)",
+        "w": 1
+      }
+    ],
+    "header": null,
+    "footer": "rgb(47, 58, 55)",
+    "fonts": {
+      "body": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1": "swissra, \"swissra Fallback\"",
+      "h2": "swissra, \"swissra Fallback\"",
+      "button": "swissra, \"swissra Fallback\""
+    },
+    "cssVars": {
+      "--background": "#c8c1a1",
+      "--foreground": "#171717"
+    },
+    "logo": {
+      "type": "img",
+      "src": "https://soun-theta.vercel.app/_next/image?url=%2Fassets%2Fnav-logo.png&w=64&q=75"
+    }
+  },
+  "logo": "/cases/soun/logo.png"
+}

@@ -1,0 +1,59 @@
+{
+  "banner": {
+    "src": "/cases/rowad-al-qimma/social/banner.webp",
+    "width": 1240,
+    "height": 472
+  },
+  "posts": [
+    {
+      "src": "/cases/rowad-al-qimma/social/post-01.webp",
+      "width": 398,
+      "height": 498
+    },
+    {
+      "src": "/cases/rowad-al-qimma/social/post-02.webp",
+      "width": 398,
+      "height": 498
+    },
+    {
+      "src": "/cases/rowad-al-qimma/social/post-03.webp",
+      "width": 398,
+      "height": 498
+    },
+    {
+      "src": "/cases/rowad-al-qimma/social/post-04.webp",
+      "width": 398,
+      "height": 498
+    },
+    {
+      "src": "/cases/rowad-al-qimma/social/post-05.webp",
+      "width": 398,
+      "height": 498
+    },
+    {
+      "src": "/cases/rowad-al-qimma/social/post-06.webp",
+      "width": 398,
+      "height": 498
+    },
+    {
+      "src": "/cases/rowad-al-qimma/social/post-07.webp",
+      "width": 311,
+      "height": 388
+    },
+    {
+      "src": "/cases/rowad-al-qimma/social/post-08.webp",
+      "width": 308,
+      "height": 385
+    },
+    {
+      "src": "/cases/rowad-al-qimma/social/post-09.webp",
+      "width": 311,
+      "height": 388
+    },
+    {
+      "src": "/cases/rowad-al-qimma/social/post-10.webp",
+      "width": 310,
+      "height": 388
+    }
+  ]
+}

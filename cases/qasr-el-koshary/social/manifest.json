@@ -1,0 +1,54 @@
+{
+  "banner": {
+    "src": "/cases/qasr-el-koshary/social/banner.webp",
+    "width": 1284,
+    "height": 541
+  },
+  "posts": [
+    {
+      "src": "/cases/qasr-el-koshary/social/post-01.webp",
+      "width": 402,
+      "height": 501
+    },
+    {
+      "src": "/cases/qasr-el-koshary/social/post-02.webp",
+      "width": 401,
+      "height": 501
+    },
+    {
+      "src": "/cases/qasr-el-koshary/social/post-03.webp",
+      "width": 401,
+      "height": 501
+    },
+    {
+      "src": "/cases/qasr-el-koshary/social/post-04.webp",
+      "width": 402,
+      "height": 501
+    },
+    {
+      "src": "/cases/qasr-el-koshary/social/post-05.webp",
+      "width": 401,
+      "height": 501
+    },
+    {
+      "src": "/cases/qasr-el-koshary/social/post-06.webp",
+      "width": 401,
+      "height": 501
+    },
+    {
+      "src": "/cases/qasr-el-koshary/social/post-07.webp",
+      "width": 402,
+      "height": 501
+    },
+    {
+      "src": "/cases/qasr-el-koshary/social/post-08.webp",
+      "width": 401,
+      "height": 501
+    },
+    {
+      "src": "/cases/qasr-el-koshary/social/post-09.webp",
+      "width": 401,
+      "height": 501
+    }
+  ]
+}

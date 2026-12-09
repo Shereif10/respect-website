@@ -1,0 +1,395 @@
+{
+  "slug": "lily-lenses",
+  "source": "live",
+  "locales": {
+    "en": {
+      "url": "https://lilylenses.com/",
+      "title": "Lily",
+      "desktop": {
+        "full": [
+          {
+            "src": "/cases/lily-lenses/desktop/en-full-01.webp",
+            "avif": "/cases/lily-lenses/desktop/en-full-01.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/cases/lily-lenses/desktop/en-full-02.webp",
+            "avif": "/cases/lily-lenses/desktop/en-full-02.avif",
+            "width": 1440,
+            "height": 882
+          }
+        ],
+        "sections": [
+          {
+            "src": "/cases/lily-lenses/desktop/en-section-1.webp",
+            "avif": "/cases/lily-lenses/desktop/en-section-1.avif",
+            "width": 1440,
+            "height": 420
+          },
+          {
+            "src": "/cases/lily-lenses/desktop/en-section-2.webp",
+            "avif": "/cases/lily-lenses/desktop/en-section-2.avif",
+            "width": 1440,
+            "height": 604
+          },
+          {
+            "src": "/cases/lily-lenses/desktop/en-section-3.webp",
+            "avif": "/cases/lily-lenses/desktop/en-section-3.avif",
+            "width": 1440,
+            "height": 815
+          }
+        ],
+        "footer": {
+          "src": "/cases/lily-lenses/desktop/en-footer.webp",
+          "avif": "/cases/lily-lenses/desktop/en-footer.avif",
+          "width": 1440,
+          "height": 404
+        },
+        "hero": {
+          "src": "/cases/lily-lenses/desktop/en-hero.webp",
+          "avif": "/cases/lily-lenses/desktop/en-hero.avif",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "mobile": {
+        "full": [
+          {
+            "src": "/cases/lily-lenses/mobile/en-full-01.webp",
+            "avif": "/cases/lily-lenses/mobile/en-full-01.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/cases/lily-lenses/mobile/en-full-02.webp",
+            "avif": "/cases/lily-lenses/mobile/en-full-02.avif",
+            "width": 780,
+            "height": 5234
+          }
+        ],
+        "sections": [
+          {
+            "src": "/cases/lily-lenses/mobile/en-section-1.webp",
+            "avif": "/cases/lily-lenses/mobile/en-section-1.avif",
+            "width": 780,
+            "height": 3762
+          },
+          {
+            "src": "/cases/lily-lenses/mobile/en-section-2.webp",
+            "avif": "/cases/lily-lenses/mobile/en-section-2.avif",
+            "width": 780,
+            "height": 1419
+          },
+          {
+            "src": "/cases/lily-lenses/mobile/en-section-3.webp",
+            "avif": "/cases/lily-lenses/mobile/en-section-3.avif",
+            "width": 780,
+            "height": 1758
+          }
+        ],
+        "footer": {
+          "src": "/cases/lily-lenses/mobile/en-footer.webp",
+          "avif": "/cases/lily-lenses/mobile/en-footer.avif",
+          "width": 780,
+          "height": 1847
+        },
+        "hero": {
+          "src": "/cases/lily-lenses/mobile/en-hero.webp",
+          "avif": "/cases/lily-lenses/mobile/en-hero.avif",
+          "width": 780,
+          "height": 1688
+        },
+        "menu": {
+          "src": "/cases/lily-lenses/mobile/en-menu.webp",
+          "avif": "/cases/lily-lenses/mobile/en-menu.avif",
+          "width": 780,
+          "height": 1688
+        }
+      },
+      "video": {
+        "desktop": {
+          "mp4": "/cases/lily-lenses/video/desktop-en.mp4",
+          "webm": "/cases/lily-lenses/video/desktop-en.webm",
+          "width": 1280,
+          "height": 720,
+          "poster": "/cases/lily-lenses/video/desktop-en-poster.webp"
+        },
+        "mobile": {
+          "mp4": "/cases/lily-lenses/video/mobile-en.mp4",
+          "webm": "/cases/lily-lenses/video/mobile-en.webm",
+          "width": 390,
+          "height": 844,
+          "poster": "/cases/lily-lenses/video/mobile-en-poster.webp"
+        }
+      }
+    },
+    "ar": {
+      "url": "https://lilylenses.com/ar/",
+      "title": "Lily",
+      "desktop": {
+        "full": [
+          {
+            "src": "/cases/lily-lenses/desktop/ar-full-01.webp",
+            "avif": "/cases/lily-lenses/desktop/ar-full-01.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/cases/lily-lenses/desktop/ar-full-02.webp",
+            "avif": "/cases/lily-lenses/desktop/ar-full-02.avif",
+            "width": 1440,
+            "height": 791
+          }
+        ],
+        "sections": [
+          {
+            "src": "/cases/lily-lenses/desktop/ar-section-1.webp",
+            "avif": "/cases/lily-lenses/desktop/ar-section-1.avif",
+            "width": 1440,
+            "height": 420
+          },
+          {
+            "src": "/cases/lily-lenses/desktop/ar-section-2.webp",
+            "avif": "/cases/lily-lenses/desktop/ar-section-2.avif",
+            "width": 1440,
+            "height": 573
+          },
+          {
+            "src": "/cases/lily-lenses/desktop/ar-section-3.webp",
+            "avif": "/cases/lily-lenses/desktop/ar-section-3.avif",
+            "width": 1440,
+            "height": 782
+          }
+        ],
+        "footer": {
+          "src": "/cases/lily-lenses/desktop/ar-footer.webp",
+          "avif": "/cases/lily-lenses/desktop/ar-footer.avif",
+          "width": 1440,
+          "height": 375
+        },
+        "hero": {
+          "src": "/cases/lily-lenses/desktop/ar-hero.webp",
+          "avif": "/cases/lily-lenses/desktop/ar-hero.avif",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "mobile": {
+        "full": [
+          {
+            "src": "/cases/lily-lenses/mobile/ar-full-01.webp",
+            "avif": "/cases/lily-lenses/mobile/ar-full-01.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/cases/lily-lenses/mobile/ar-full-02.webp",
+            "avif": "/cases/lily-lenses/mobile/ar-full-02.avif",
+            "width": 780,
+            "height": 4878
+          }
+        ],
+        "sections": [
+          {
+            "src": "/cases/lily-lenses/mobile/ar-section-1.webp",
+            "avif": "/cases/lily-lenses/mobile/ar-section-1.avif",
+            "width": 780,
+            "height": 3659
+          },
+          {
+            "src": "/cases/lily-lenses/mobile/ar-section-2.webp",
+            "avif": "/cases/lily-lenses/mobile/ar-section-2.avif",
+            "width": 780,
+            "height": 1413
+          },
+          {
+            "src": "/cases/lily-lenses/mobile/ar-section-3.webp",
+            "avif": "/cases/lily-lenses/mobile/ar-section-3.avif",
+            "width": 780,
+            "height": 1646
+          }
+        ],
+        "footer": {
+          "src": "/cases/lily-lenses/mobile/ar-footer.webp",
+          "avif": "/cases/lily-lenses/mobile/ar-footer.avif",
+          "width": 780,
+          "height": 1818
+        },
+        "hero": {
+          "src": "/cases/lily-lenses/mobile/ar-hero.webp",
+          "avif": "/cases/lily-lenses/mobile/ar-hero.avif",
+          "width": 780,
+          "height": 1688
+        },
+        "menu": {
+          "src": "/cases/lily-lenses/mobile/ar-menu.webp",
+          "avif": "/cases/lily-lenses/mobile/ar-menu.avif",
+          "width": 780,
+          "height": 1688
+        }
+      },
+      "video": {
+        "desktop": {
+          "mp4": "/cases/lily-lenses/video/desktop-ar.mp4",
+          "webm": "/cases/lily-lenses/video/desktop-ar.webm",
+          "width": 1280,
+          "height": 720,
+          "poster": "/cases/lily-lenses/video/desktop-ar-poster.webp"
+        },
+        "mobile": {
+          "mp4": "/cases/lily-lenses/video/mobile-ar.mp4",
+          "webm": "/cases/lily-lenses/video/mobile-ar.webm",
+          "width": 390,
+          "height": 844,
+          "poster": "/cases/lily-lenses/video/mobile-ar-poster.webp"
+        }
+      }
+    }
+  },
+  "notes": [],
+  "brand": {
+    "backgrounds": [
+      {
+        "c": "rgb(254, 252, 221)",
+        "w": 13382170
+      },
+      {
+        "c": "rgb(75, 46, 43)",
+        "w": 1873422
+      },
+      {
+        "c": "rgb(51, 28, 22)",
+        "w": 1032000
+      },
+      {
+        "c": "rgba(254, 252, 221, 0.08)",
+        "w": 359343
+      },
+      {
+        "c": "rgb(136, 83, 55)",
+        "w": 77152
+      },
+      {
+        "c": "rgb(125, 148, 168)",
+        "w": 8788
+      },
+      {
+        "c": "rgb(172, 125, 97)",
+        "w": 8788
+      },
+      {
+        "c": "rgb(170, 164, 154)",
+        "w": 8464
+      }
+    ],
+    "text": [
+      {
+        "c": "rgb(51, 28, 22)",
+        "w": 710
+      },
+      {
+        "c": "rgb(254, 252, 221)",
+        "w": 442
+      },
+      {
+        "c": "rgba(254, 252, 221, 0.9)",
+        "w": 367
+      },
+      {
+        "c": "rgb(136, 83, 55)",
+        "w": 229
+      },
+      {
+        "c": "rgba(254, 252, 221, 0.93)",
+        "w": 214
+      },
+      {
+        "c": "rgba(254, 252, 221, 0.82)",
+        "w": 168
+      }
+    ],
+    "buttons": [
+      {
+        "c": "rgb(250, 211, 202)",
+        "w": 2
+      },
+      {
+        "c": "rgba(254, 252, 221, 0.92)",
+        "w": 2
+      },
+      {
+        "c": "rgb(136, 83, 55)",
+        "w": 2
+      },
+      {
+        "c": "rgb(254, 252, 221)",
+        "w": 1
+      }
+    ],
+    "header": "rgb(254, 252, 221)",
+    "footer": "rgb(51, 28, 22)",
+    "fonts": {
+      "body": "\"Elms Sans Light\", \"Segoe UI\", -apple-system, \"Helvetica Neue\", sans-serif",
+      "h1": "Sellendra, Georgia, serif",
+      "h2": "Sellendra, Georgia, serif",
+      "button": "\"Elms Sans Light\", \"Segoe UI\", -apple-system, \"Helvetica Neue\", sans-serif"
+    },
+    "cssVars": {
+      "--ast-code-block-background": "#ECEFF3",
+      "--ast-comment-inputs-background": "#FFF",
+      "--ast-global-dark-bg-style": "#fff",
+      "--ast-global-dark-lfs": "#fbfbfb",
+      "--ast-widget-bg-color": "#fafafa",
+      "--ast-wc-container-head-bg-color": "#fbfbfb",
+      "--ast-title-layout-bg": "#eeeeee",
+      "--ast-search-border-color": "#e7e7e7",
+      "--ast-lifter-hover-bg": "#e6e6e6",
+      "--ast-gallery-block-color": "#000",
+      "--ast-global-color-0": "#885337",
+      "--ast-global-color-1": "#723427",
+      "--ast-global-color-2": "#1e293b",
+      "--ast-global-color-3": "#334155",
+      "--ast-global-color-4": "#FFFFFF",
+      "--ast-global-color-5": "#F0F5FA",
+      "--ast-global-color-6": "#111111",
+      "--ast-global-color-7": "#D1D5DB",
+      "--ast-global-color-8": "#111111",
+      "--wp-block-synced-color": "#7a00df",
+      "--wp-editor-canvas-background": "#ddd",
+      "--wp-admin-theme-color": "#007cba",
+      "--wp-admin-theme-color-darker-10": "#006ba1",
+      "--wp-admin-theme-color-darker-20": "#005a87",
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--white": "#ffffff",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--lily-cream": "#FEFCDD",
+      "--lily-warm-brown": "#885337",
+      "--lily-peach": "#FAD3CA",
+      "--lily-tan": "#AC7D61",
+      "--lily-deep-brown": "#723427",
+      "--lily-espresso": "#4B2E2B",
+      "--lily-dark-brown": "#331C16",
+      "--lily-surface": "#FEFCDD",
+      "--lily-white": "#FEFCDD",
+      "--lily-muted": "#885337",
+      "--lily-line": "rgba(51, 28, 22, 0.14)",
+      "--lily-accent-dark": "#331C16",
+      "--lily-error": "#885337"
+    },
+    "logo": {
+      "type": "img",
+      "src": "https://lilylenses.com/wp-content/uploads/2026/09/lily-icons-02.png"
+    }
+  },
+  "logo": "/cases/lily-lenses/logo.png"
+}

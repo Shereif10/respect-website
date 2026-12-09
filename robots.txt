@@ -1,0 +1,9 @@
+User-Agent: *
+Allow: /
+Disallow: /studio
+Disallow: /api/
+Disallow: /en/preview/
+Disallow: /ar/preview/
+
+Host: https://respect-solutions.com
+Sitemap: https://respect-solutions.com/sitemap.xml

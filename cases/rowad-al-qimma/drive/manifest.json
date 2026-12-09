@@ -1,0 +1,25 @@
+{
+  "social": [
+    {
+      "src": "/cases/rowad-al-qimma/drive/post-01.webp",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "src": "/cases/rowad-al-qimma/drive/post-02.webp",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "src": "/cases/rowad-al-qimma/drive/post-03.webp",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "src": "/cases/rowad-al-qimma/drive/post-04.webp",
+      "width": 1080,
+      "height": 1350
+    }
+  ],
+  "brand": null
+}

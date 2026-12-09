@@ -1,0 +1,24 @@
+{
+  "banner": {
+    "src": "/cases/fahad-al-zeyoudi/social/banner.webp",
+    "width": 1239,
+    "height": 544
+  },
+  "posts": [
+    {
+      "src": "/cases/fahad-al-zeyoudi/social/post-01.webp",
+      "width": 397,
+      "height": 497
+    },
+    {
+      "src": "/cases/fahad-al-zeyoudi/social/post-02.webp",
+      "width": 398,
+      "height": 497
+    },
+    {
+      "src": "/cases/fahad-al-zeyoudi/social/post-03.webp",
+      "width": 398,
+      "height": 497
+    }
+  ]
+}

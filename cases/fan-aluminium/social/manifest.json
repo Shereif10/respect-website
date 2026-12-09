@@ -1,0 +1,24 @@
+{
+  "banner": {
+    "src": "/cases/fan-aluminium/social/banner.webp",
+    "width": 1246,
+    "height": 544
+  },
+  "posts": [
+    {
+      "src": "/cases/fan-aluminium/social/post-01.webp",
+      "width": 399,
+      "height": 499
+    },
+    {
+      "src": "/cases/fan-aluminium/social/post-02.webp",
+      "width": 400,
+      "height": 501
+    },
+    {
+      "src": "/cases/fan-aluminium/social/post-03.webp",
+      "width": 400,
+      "height": 497
+    }
+  ]
+}

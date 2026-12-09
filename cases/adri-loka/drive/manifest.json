@@ -1,0 +1,19 @@
+{
+  "social": [
+    {
+      "src": "/cases/adri-loka/drive/post-01.webp",
+      "width": 1080,
+      "height": 1350
+    }
+  ],
+  "brand": {
+    "system": [],
+    "applications": [
+      {
+        "src": "/cases/adri-loka/drive/app-01.webp",
+        "width": 1600,
+        "height": 1131
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "banner": {
+    "src": "/cases/axis/social/banner.webp",
+    "width": 1284,
+    "height": 542
+  },
+  "posts": [
+    {
+      "src": "/cases/axis/social/post-01.webp",
+      "width": 402,
+      "height": 502
+    },
+    {
+      "src": "/cases/axis/social/post-02.webp",
+      "width": 401,
+      "height": 502
+    },
+    {
+      "src": "/cases/axis/social/post-03.webp",
+      "width": 401,
+      "height": 502
+    },
+    {
+      "src": "/cases/axis/social/post-04.webp",
+      "width": 401,
+      "height": 503
+    },
+    {
+      "src": "/cases/axis/social/post-05.webp",
+      "width": 401,
+      "height": 503
+    },
+    {
+      "src": "/cases/axis/social/post-06.webp",
+      "width": 401,
+      "height": 503
+    }
+  ]
+}

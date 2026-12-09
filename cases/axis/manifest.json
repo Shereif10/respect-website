@@ -1,0 +1,255 @@
+{
+  "slug": "axis",
+  "source": "live",
+  "locales": {
+    "en": {
+      "url": "https://shereif10.github.io/axis-restaurant/",
+      "title": "AXIS — Restaurant & Cafe",
+      "desktop": {
+        "full": [
+          {
+            "src": "/cases/axis/desktop/en-full-01.webp",
+            "avif": "/cases/axis/desktop/en-full-01.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/cases/axis/desktop/en-full-02.webp",
+            "avif": "/cases/axis/desktop/en-full-02.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/cases/axis/desktop/en-full-03.webp",
+            "avif": "/cases/axis/desktop/en-full-03.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/cases/axis/desktop/en-full-04.webp",
+            "avif": "/cases/axis/desktop/en-full-04.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/cases/axis/desktop/en-full-05.webp",
+            "avif": "/cases/axis/desktop/en-full-05.avif",
+            "width": 1440,
+            "height": 1561
+          }
+        ],
+        "sections": [
+          {
+            "src": "/cases/axis/desktop/en-section-1.webp",
+            "avif": "/cases/axis/desktop/en-section-1.avif",
+            "width": 1440,
+            "height": 983
+          },
+          {
+            "src": "/cases/axis/desktop/en-section-2.webp",
+            "avif": "/cases/axis/desktop/en-section-2.avif",
+            "width": 1440,
+            "height": 1022
+          },
+          {
+            "src": "/cases/axis/desktop/en-section-3.webp",
+            "avif": "/cases/axis/desktop/en-section-3.avif",
+            "width": 1440,
+            "height": 807
+          }
+        ],
+        "footer": {
+          "src": "/cases/axis/desktop/en-footer.webp",
+          "avif": "/cases/axis/desktop/en-footer.avif",
+          "width": 1440,
+          "height": 272
+        },
+        "hero": {
+          "src": "/cases/axis/desktop/en-hero.webp",
+          "avif": "/cases/axis/desktop/en-hero.avif",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "mobile": {
+        "full": [
+          {
+            "src": "/cases/axis/mobile/en-full-01.webp",
+            "avif": "/cases/axis/mobile/en-full-01.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/cases/axis/mobile/en-full-02.webp",
+            "avif": "/cases/axis/mobile/en-full-02.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/cases/axis/mobile/en-full-03.webp",
+            "avif": "/cases/axis/mobile/en-full-03.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/cases/axis/mobile/en-full-04.webp",
+            "avif": "/cases/axis/mobile/en-full-04.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/cases/axis/mobile/en-full-05.webp",
+            "avif": "/cases/axis/mobile/en-full-05.avif",
+            "width": 780,
+            "height": 2094
+          }
+        ],
+        "sections": [
+          {
+            "src": "/cases/axis/mobile/en-section-1.webp",
+            "avif": "/cases/axis/mobile/en-section-1.avif",
+            "width": 780,
+            "height": 2084
+          },
+          {
+            "src": "/cases/axis/mobile/en-section-2.webp",
+            "avif": "/cases/axis/mobile/en-section-2.avif",
+            "width": 780,
+            "height": 3469
+          },
+          {
+            "src": "/cases/axis/mobile/en-section-3.webp",
+            "avif": "/cases/axis/mobile/en-section-3.avif",
+            "width": 780,
+            "height": 2830
+          }
+        ],
+        "footer": {
+          "src": "/cases/axis/mobile/en-footer.webp",
+          "avif": "/cases/axis/mobile/en-footer.avif",
+          "width": 780,
+          "height": 1434
+        },
+        "hero": {
+          "src": "/cases/axis/mobile/en-hero.webp",
+          "avif": "/cases/axis/mobile/en-hero.avif",
+          "width": 780,
+          "height": 1688
+        },
+        "menu": {
+          "src": "/cases/axis/mobile/en-menu.webp",
+          "avif": "/cases/axis/mobile/en-menu.avif",
+          "width": 780,
+          "height": 1688
+        }
+      },
+      "video": {
+        "desktop": {
+          "mp4": "/cases/axis/video/desktop-en.mp4",
+          "webm": "/cases/axis/video/desktop-en.webm",
+          "width": 1280,
+          "height": 720,
+          "poster": "/cases/axis/video/desktop-en-poster.webp"
+        },
+        "mobile": {
+          "mp4": "/cases/axis/video/mobile-en.mp4",
+          "webm": "/cases/axis/video/mobile-en.webm",
+          "width": 390,
+          "height": 844,
+          "poster": "/cases/axis/video/mobile-en-poster.webp"
+        }
+      }
+    }
+  },
+  "notes": [],
+  "brand": {
+    "backgrounds": [
+      {
+        "c": "rgb(247, 238, 225)",
+        "w": 39295260
+      },
+      {
+        "c": "rgb(112, 40, 49)",
+        "w": 6614917
+      },
+      {
+        "c": "rgb(255, 255, 255)",
+        "w": 5770600
+      },
+      {
+        "c": "rgb(29, 8, 11)",
+        "w": 4147200
+      },
+      {
+        "c": "rgb(50, 16, 21)",
+        "w": 696960
+      },
+      {
+        "c": "rgb(220, 157, 104)",
+        "w": 157874
+      },
+      {
+        "c": "rgb(240, 182, 127)",
+        "w": 8178
+      },
+      {
+        "c": "rgba(24, 5, 8, 0.18)",
+        "w": 8178
+      }
+    ],
+    "text": [
+      {
+        "c": "rgb(247, 238, 225)",
+        "w": 1213
+      },
+      {
+        "c": "rgb(112, 40, 49)",
+        "w": 553
+      },
+      {
+        "c": "rgb(36, 20, 22)",
+        "w": 160
+      },
+      {
+        "c": "rgba(82, 29, 36, 0.72)",
+        "w": 146
+      },
+      {
+        "c": "rgb(220, 157, 104)",
+        "w": 80
+      },
+      {
+        "c": "rgba(82, 29, 36, 0.65)",
+        "w": 65
+      }
+    ],
+    "buttons": [
+      {
+        "c": "rgb(220, 157, 104)",
+        "w": 1
+      }
+    ],
+    "header": "rgba(0, 0, 0, 0)",
+    "footer": "rgb(50, 16, 21)",
+    "fonts": {
+      "body": "\"DM Sans\", sans-serif",
+      "h1": "\"Cormorant Garamond\", serif",
+      "h2": "\"Cormorant Garamond\", serif",
+      "button": "\"DM Sans\", sans-serif"
+    },
+    "cssVars": {
+      "--wine": "#702831",
+      "--wine2": "#4d1820",
+      "--wine3": "#321015",
+      "--cream": "#f7eee1",
+      "--gold": "#dc9d68",
+      "--ink": "#241416",
+      "--line": "rgba(112,40,49,.2)"
+    },
+    "logo": {
+      "type": "img",
+      "src": "https://shereif10.github.io/axis-restaurant/assets/logo-transparent.png"
+    }
+  },
+  "logo": "/cases/axis/logo.png"
+}

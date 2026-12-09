@@ -1,0 +1,35 @@
+{
+  "social": [
+    {
+      "src": "/cases/lamar/drive/post-01.webp",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "src": "/cases/lamar/drive/post-02.webp",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "src": "/cases/lamar/drive/post-03.webp",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "src": "/cases/lamar/drive/post-04.webp",
+      "width": 1080,
+      "height": 1341
+    },
+    {
+      "src": "/cases/lamar/drive/post-05.webp",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "src": "/cases/lamar/drive/post-06.webp",
+      "width": 1080,
+      "height": 1350
+    }
+  ],
+  "brand": null
+}

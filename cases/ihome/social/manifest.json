@@ -1,0 +1,24 @@
+{
+  "banner": {
+    "src": "/cases/ihome/social/banner.webp",
+    "width": 1247,
+    "height": 548
+  },
+  "posts": [
+    {
+      "src": "/cases/ihome/social/post-01.webp",
+      "width": 384,
+      "height": 447
+    },
+    {
+      "src": "/cases/ihome/social/post-02.webp",
+      "width": 401,
+      "height": 450
+    },
+    {
+      "src": "/cases/ihome/social/post-03.webp",
+      "width": 400,
+      "height": 451
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "banner": {
+    "src": "/cases/al-sultan/social/banner.webp",
+    "width": 1249,
+    "height": 551
+  },
+  "posts": [
+    {
+      "src": "/cases/al-sultan/social/post-01.webp",
+      "width": 401,
+      "height": 502
+    },
+    {
+      "src": "/cases/al-sultan/social/post-02.webp",
+      "width": 402,
+      "height": 502
+    },
+    {
+      "src": "/cases/al-sultan/social/post-03.webp",
+      "width": 401,
+      "height": 502
+    },
+    {
+      "src": "/cases/al-sultan/social/post-04.webp",
+      "width": 402,
+      "height": 502
+    },
+    {
+      "src": "/cases/al-sultan/social/post-05.webp",
+      "width": 402,
+      "height": 501
+    },
+    {
+      "src": "/cases/al-sultan/social/post-06.webp",
+      "width": 402,
+      "height": 501
+    }
+  ]
+}

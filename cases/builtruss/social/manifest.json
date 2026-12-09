@@ -1,0 +1,24 @@
+{
+  "banner": {
+    "src": "/cases/builtruss/social/banner.webp",
+    "width": 866,
+    "height": 413
+  },
+  "posts": [
+    {
+      "src": "/cases/builtruss/social/post-01.webp",
+      "width": 401,
+      "height": 501
+    },
+    {
+      "src": "/cases/builtruss/social/post-02.webp",
+      "width": 401,
+      "height": 502
+    },
+    {
+      "src": "/cases/builtruss/social/post-03.webp",
+      "width": 401,
+      "height": 478
+    }
+  ]
+}

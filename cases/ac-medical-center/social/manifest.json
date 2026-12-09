@@ -1,0 +1,39 @@
+{
+  "banner": {
+    "src": "/cases/ac-medical-center/social/banner.webp",
+    "width": 1281,
+    "height": 441
+  },
+  "posts": [
+    {
+      "src": "/cases/ac-medical-center/social/post-01.webp",
+      "width": 401,
+      "height": 401
+    },
+    {
+      "src": "/cases/ac-medical-center/social/post-02.webp",
+      "width": 400,
+      "height": 401
+    },
+    {
+      "src": "/cases/ac-medical-center/social/post-03.webp",
+      "width": 400,
+      "height": 401
+    },
+    {
+      "src": "/cases/ac-medical-center/social/post-04.webp",
+      "width": 401,
+      "height": 402
+    },
+    {
+      "src": "/cases/ac-medical-center/social/post-05.webp",
+      "width": 400,
+      "height": 402
+    },
+    {
+      "src": "/cases/ac-medical-center/social/post-06.webp",
+      "width": 400,
+      "height": 402
+    }
+  ]
+}
