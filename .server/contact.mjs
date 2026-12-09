@@ -59,11 +59,15 @@ async function handle(req, res) {
   const ip = String(req.headers['x-real-ip'] ?? req.headers['x-forwarded-for'] ?? req.socket.remoteAddress ?? '').split(',')[0].trim();
   if (limited(ip)) return send(res, 429, { success: false, error: 'Too many requests' });
 
-  let raw = '';
+  // Collect bytes and decode once, so multi-byte UTF-8 (Arabic, dashes) is never split across chunks.
+  const chunks = [];
+  let size = 0;
   for await (const chunk of req) {
-    raw += chunk;
-    if (raw.length > MAX_BODY) return send(res, 413, { success: false });
+    size += chunk.length;
+    if (size > MAX_BODY) return send(res, 413, { success: false });
+    chunks.push(chunk);
   }
+  const raw = Buffer.concat(chunks).toString('utf8');
   let data;
   try {
     data = JSON.parse(raw);
