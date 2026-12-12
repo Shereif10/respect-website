@@ -575,6 +575,34 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://respect-solutions.com/en/work/xk/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://respect-solutions.com/en/work/xk/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://respect-solutions.com/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/xk/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://respect-solutions.com/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/xk/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://respect-solutions.com/en/work/xk/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://respect-solutions.com/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/xk/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://respect-solutions.com/en/work/omar-salem/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://respect-solutions.com/en/work/omar-salem/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://respect-solutions.com/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/omar-salem/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://respect-solutions.com/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/omar-salem/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://respect-solutions.com/en/work/omar-salem/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://respect-solutions.com/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/omar-salem/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://respect-solutions.com/en/work/zamna/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://respect-solutions.com/en/work/zamna/" />
 <xhtml:link rel="alternate" hreflang="ar" href="https://respect-solutions.com/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/zamna/" />
