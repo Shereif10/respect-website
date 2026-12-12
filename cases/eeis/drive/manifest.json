@@ -1,0 +1,54 @@
+{
+  "social": [],
+  "brand": {
+    "system": [
+      {
+        "src": "/cases/eeis/drive/system-01.webp",
+        "width": 1600,
+        "height": 978
+      }
+    ],
+    "applications": [
+      {
+        "src": "/cases/eeis/drive/app-01.webp",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "src": "/cases/eeis/drive/app-02.webp",
+        "width": 1600,
+        "height": 1067
+      },
+      {
+        "src": "/cases/eeis/drive/app-03.webp",
+        "width": 1600,
+        "height": 1067
+      },
+      {
+        "src": "/cases/eeis/drive/app-04.webp",
+        "width": 1600,
+        "height": 1280
+      },
+      {
+        "src": "/cases/eeis/drive/app-05.webp",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "src": "/cases/eeis/drive/app-06.webp",
+        "width": 1600,
+        "height": 1067
+      },
+      {
+        "src": "/cases/eeis/drive/app-07.webp",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "logo": {
+      "src": "/cases/eeis/drive/logo.webp",
+      "width": 1000,
+      "height": 290
+    }
+  }
+}
