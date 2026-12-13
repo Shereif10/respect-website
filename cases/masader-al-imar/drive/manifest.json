@@ -1,0 +1,33 @@
+{
+  "social": [],
+  "brand": {
+    "system": [
+      {
+        "src": "/cases/masader-al-imar/drive/system-01.webp",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "src": "/cases/masader-al-imar/drive/system-02.webp",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "src": "/cases/masader-al-imar/drive/system-03.webp",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "src": "/cases/masader-al-imar/drive/system-04.webp",
+        "width": 1600,
+        "height": 1000
+      }
+    ],
+    "applications": [],
+    "logo": {
+      "src": "/cases/masader-al-imar/drive/logo.webp",
+      "width": 1000,
+      "height": 360
+    }
+  }
+}

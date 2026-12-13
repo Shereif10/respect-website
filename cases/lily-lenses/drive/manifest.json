@@ -1,0 +1,23 @@
+{
+  "social": [],
+  "brand": {
+    "system": [
+      {
+        "src": "/cases/lily-lenses/drive/system-01.webp",
+        "width": 1600,
+        "height": 962
+      },
+      {
+        "src": "/cases/lily-lenses/drive/system-02.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ],
+    "applications": [],
+    "logo": {
+      "src": "/cases/lily-lenses/drive/logo.webp",
+      "width": 1055,
+      "height": 642
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "social": [],
+  "brand": {
+    "system": [
+      {
+        "src": "/cases/builtruss/drive/system-01.webp",
+        "width": 1095,
+        "height": 741
+      }
+    ],
+    "applications": [
+      {
+        "src": "/cases/builtruss/drive/app-01.webp",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "src": "/cases/builtruss/drive/app-02.webp",
+        "width": 1600,
+        "height": 1067
+      },
+      {
+        "src": "/cases/builtruss/drive/app-03.webp",
+        "width": 1600,
+        "height": 1067
+      },
+      {
+        "src": "/cases/builtruss/drive/app-04.webp",
+        "width": 1600,
+        "height": 1280
+      },
+      {
+        "src": "/cases/builtruss/drive/app-05.webp",
+        "width": 1600,
+        "height": 1067
+      },
+      {
+        "src": "/cases/builtruss/drive/app-06.webp",
+        "width": 1600,
+        "height": 1066
+      },
+      {
+        "src": "/cases/builtruss/drive/app-07.webp",
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "src": "/cases/builtruss/drive/app-08.webp",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "logo": {
+      "src": "/cases/builtruss/drive/logo.webp",
+      "width": 1600,
+      "height": 549
+    }
+  }
+}
