@@ -8,11 +8,6 @@
         "height": 1132
       },
       {
-        "src": "/respect-website/cases/baedeker/drive/system-02.webp",
-        "width": 1600,
-        "height": 1132
-      },
-      {
         "src": "/respect-website/cases/baedeker/drive/system-03.webp",
         "width": 1600,
         "height": 1132
@@ -42,8 +37,8 @@
     ],
     "logo": {
       "src": "/respect-website/cases/baedeker/drive/logo.webp",
-      "width": 231,
-      "height": 164
+      "width": 1600,
+      "height": 1403
     }
   }
 }
