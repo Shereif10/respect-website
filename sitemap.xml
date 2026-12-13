@@ -351,6 +351,20 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://shereif10.github.io/respect-website/en/work/baedeker/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://shereif10.github.io/respect-website/en/work/baedeker/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/baedeker/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/baedeker/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://shereif10.github.io/respect-website/en/work/baedeker/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/baedeker/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://shereif10.github.io/respect-website/en/work/ac-medical-center/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://shereif10.github.io/respect-website/en/work/ac-medical-center/" />
 <xhtml:link rel="alternate" hreflang="ar" href="https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/ac-medical-center/" />

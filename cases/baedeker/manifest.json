@@ -1,0 +1,347 @@
+{
+  "slug": "baedeker",
+  "source": "live",
+  "locales": {
+    "en": {
+      "url": "https://beadekertravel.respect-solutions.com/en",
+      "title": "Baedekertravel Travel Agency - Baedekertravel Travel Agency",
+      "desktop": {
+        "full": [
+          {
+            "src": "/respect-website/cases/baedeker/desktop/en-full-01.webp",
+            "avif": "/respect-website/cases/baedeker/desktop/en-full-01.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/baedeker/desktop/en-full-02.webp",
+            "avif": "/respect-website/cases/baedeker/desktop/en-full-02.avif",
+            "width": 1440,
+            "height": 518
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/baedeker/desktop/en-section-1.webp",
+            "avif": "/respect-website/cases/baedeker/desktop/en-section-1.avif",
+            "width": 1440,
+            "height": 398
+          },
+          {
+            "src": "/respect-website/cases/baedeker/desktop/en-section-2.webp",
+            "avif": "/respect-website/cases/baedeker/desktop/en-section-2.avif",
+            "width": 1440,
+            "height": 393
+          },
+          {
+            "src": "/respect-website/cases/baedeker/desktop/en-section-3.webp",
+            "avif": "/respect-website/cases/baedeker/desktop/en-section-3.avif",
+            "width": 1440,
+            "height": 533
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/baedeker/desktop/en-footer.webp",
+          "avif": "/respect-website/cases/baedeker/desktop/en-footer.avif",
+          "width": 1440,
+          "height": 376
+        },
+        "hero": {
+          "src": "/respect-website/cases/baedeker/desktop/en-hero.webp",
+          "avif": "/respect-website/cases/baedeker/desktop/en-hero.avif",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "mobile": {
+        "full": [
+          {
+            "src": "/respect-website/cases/baedeker/mobile/en-full-01.webp",
+            "avif": "/respect-website/cases/baedeker/mobile/en-full-01.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/baedeker/mobile/en-full-02.webp",
+            "avif": "/respect-website/cases/baedeker/mobile/en-full-02.avif",
+            "width": 780,
+            "height": 2530
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/baedeker/mobile/en-section-1.webp",
+            "avif": "/respect-website/cases/baedeker/mobile/en-section-1.avif",
+            "width": 780,
+            "height": 1443
+          },
+          {
+            "src": "/respect-website/cases/baedeker/mobile/en-section-2.webp",
+            "avif": "/respect-website/cases/baedeker/mobile/en-section-2.avif",
+            "width": 780,
+            "height": 1031
+          },
+          {
+            "src": "/respect-website/cases/baedeker/mobile/en-section-3.webp",
+            "avif": "/respect-website/cases/baedeker/mobile/en-section-3.avif",
+            "width": 780,
+            "height": 1404
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/baedeker/mobile/en-footer.webp",
+          "avif": "/respect-website/cases/baedeker/mobile/en-footer.avif",
+          "width": 780,
+          "height": 1985
+        },
+        "hero": {
+          "src": "/respect-website/cases/baedeker/mobile/en-hero.webp",
+          "avif": "/respect-website/cases/baedeker/mobile/en-hero.avif",
+          "width": 780,
+          "height": 1688
+        },
+        "menu": {
+          "src": "/respect-website/cases/baedeker/mobile/en-menu.webp",
+          "avif": "/respect-website/cases/baedeker/mobile/en-menu.avif",
+          "width": 780,
+          "height": 1688
+        }
+      },
+      "video": {
+        "desktop": {
+          "mp4": "/respect-website/cases/baedeker/video/desktop-en.mp4",
+          "webm": "/respect-website/cases/baedeker/video/desktop-en.webm",
+          "width": 1280,
+          "height": 720,
+          "poster": "/respect-website/cases/baedeker/video/desktop-en-poster.webp"
+        },
+        "mobile": {
+          "mp4": "/respect-website/cases/baedeker/video/mobile-en.mp4",
+          "webm": "/respect-website/cases/baedeker/video/mobile-en.webm",
+          "width": 390,
+          "height": 844,
+          "poster": "/respect-website/cases/baedeker/video/mobile-en-poster.webp"
+        }
+      }
+    },
+    "ar": {
+      "url": "https://beadekertravel.respect-solutions.com/ar",
+      "title": "Baedekertravel Travel Agency - Baedekertravel Travel Agency",
+      "desktop": {
+        "full": [
+          {
+            "src": "/respect-website/cases/baedeker/desktop/ar-full-01.webp",
+            "avif": "/respect-website/cases/baedeker/desktop/ar-full-01.avif",
+            "width": 1440,
+            "height": 3000
+          },
+          {
+            "src": "/respect-website/cases/baedeker/desktop/ar-full-02.webp",
+            "avif": "/respect-website/cases/baedeker/desktop/ar-full-02.avif",
+            "width": 1440,
+            "height": 460
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/baedeker/desktop/ar-section-1.webp",
+            "avif": "/respect-website/cases/baedeker/desktop/ar-section-1.avif",
+            "width": 1440,
+            "height": 379
+          },
+          {
+            "src": "/respect-website/cases/baedeker/desktop/ar-section-2.webp",
+            "avif": "/respect-website/cases/baedeker/desktop/ar-section-2.avif",
+            "width": 1440,
+            "height": 375
+          },
+          {
+            "src": "/respect-website/cases/baedeker/desktop/ar-section-3.webp",
+            "avif": "/respect-website/cases/baedeker/desktop/ar-section-3.avif",
+            "width": 1440,
+            "height": 512
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/baedeker/desktop/ar-footer.webp",
+          "avif": "/respect-website/cases/baedeker/desktop/ar-footer.avif",
+          "width": 1440,
+          "height": 375
+        },
+        "hero": {
+          "src": "/respect-website/cases/baedeker/desktop/ar-hero.webp",
+          "avif": "/respect-website/cases/baedeker/desktop/ar-hero.avif",
+          "width": 1440,
+          "height": 810
+        }
+      },
+      "mobile": {
+        "full": [
+          {
+            "src": "/respect-website/cases/baedeker/mobile/ar-full-01.webp",
+            "avif": "/respect-website/cases/baedeker/mobile/ar-full-01.avif",
+            "width": 780,
+            "height": 8000
+          },
+          {
+            "src": "/respect-website/cases/baedeker/mobile/ar-full-02.webp",
+            "avif": "/respect-website/cases/baedeker/mobile/ar-full-02.avif",
+            "width": 780,
+            "height": 2116
+          }
+        ],
+        "sections": [
+          {
+            "src": "/respect-website/cases/baedeker/mobile/ar-section-1.webp",
+            "avif": "/respect-website/cases/baedeker/mobile/ar-section-1.avif",
+            "width": 780,
+            "height": 1395
+          },
+          {
+            "src": "/respect-website/cases/baedeker/mobile/ar-section-2.webp",
+            "avif": "/respect-website/cases/baedeker/mobile/ar-section-2.avif",
+            "width": 780,
+            "height": 1031
+          },
+          {
+            "src": "/respect-website/cases/baedeker/mobile/ar-section-3.webp",
+            "avif": "/respect-website/cases/baedeker/mobile/ar-section-3.avif",
+            "width": 780,
+            "height": 1404
+          }
+        ],
+        "footer": {
+          "src": "/respect-website/cases/baedeker/mobile/ar-footer.webp",
+          "avif": "/respect-website/cases/baedeker/mobile/ar-footer.avif",
+          "width": 780,
+          "height": 1946
+        },
+        "hero": {
+          "src": "/respect-website/cases/baedeker/mobile/ar-hero.webp",
+          "avif": "/respect-website/cases/baedeker/mobile/ar-hero.avif",
+          "width": 780,
+          "height": 1688
+        },
+        "menu": {
+          "src": "/respect-website/cases/baedeker/mobile/ar-menu.webp",
+          "avif": "/respect-website/cases/baedeker/mobile/ar-menu.avif",
+          "width": 780,
+          "height": 1688
+        }
+      },
+      "video": {
+        "desktop": {
+          "mp4": "/respect-website/cases/baedeker/video/desktop-ar.mp4",
+          "webm": "/respect-website/cases/baedeker/video/desktop-ar.webm",
+          "width": 1280,
+          "height": 720,
+          "poster": "/respect-website/cases/baedeker/video/desktop-ar-poster.webp"
+        },
+        "mobile": {
+          "mp4": "/respect-website/cases/baedeker/video/mobile-ar.mp4",
+          "webm": "/respect-website/cases/baedeker/video/mobile-ar.webm",
+          "width": 390,
+          "height": 844,
+          "poster": "/respect-website/cases/baedeker/video/mobile-ar-poster.webp"
+        }
+      }
+    }
+  },
+  "notes": [],
+  "brand": {
+    "backgrounds": [
+      {
+        "c": "oklch(0.985 0.002 247.839)",
+        "w": 3155910
+      },
+      {
+        "c": "oklab(0.194025 -0.00531445 -0.042888 / 0.5)",
+        "w": 2073600
+      },
+      {
+        "c": "rgb(255, 255, 255)",
+        "w": 1636276
+      },
+      {
+        "c": "rgb(10, 20, 40)",
+        "w": 1492642
+      },
+      {
+        "c": "oklch(0.279 0.041 260.031)",
+        "w": 674976
+      },
+      {
+        "c": "oklab(0 0 0 / 0.3)",
+        "w": 672980
+      },
+      {
+        "c": "oklab(0.999994 0.0000455678 0.0000200868 / 0.05)",
+        "w": 87860
+      },
+      {
+        "c": "oklch(0.637 0.237 25.331)",
+        "w": 41633
+      }
+    ],
+    "text": [
+      {
+        "c": "rgb(10, 20, 40)",
+        "w": 3299
+      },
+      {
+        "c": "oklch(0.704 0.04 256.788)",
+        "w": 423
+      },
+      {
+        "c": "oklch(0.372 0.044 257.287)",
+        "w": 410
+      },
+      {
+        "c": "rgb(255, 255, 255)",
+        "w": 355
+      },
+      {
+        "c": "rgb(105, 97, 74)",
+        "w": 337
+      },
+      {
+        "c": "oklch(0.872 0.01 258.338)",
+        "w": 318
+      }
+    ],
+    "buttons": [
+      {
+        "c": "rgb(255, 255, 255)",
+        "w": 8
+      },
+      {
+        "c": "rgb(105, 97, 74)",
+        "w": 2
+      },
+      {
+        "c": "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)",
+        "w": 2
+      },
+      {
+        "c": "oklch(0.984 0.003 247.858)",
+        "w": 1
+      }
+    ],
+    "header": null,
+    "footer": "rgb(10, 20, 40)",
+    "fonts": {
+      "body": "\"Elms Sans\", ui-sans-serif, system-ui, sans-serif",
+      "h1": "\"Elms Sans\", ui-sans-serif, system-ui, sans-serif",
+      "h2": "\"Elms Sans\", ui-sans-serif, system-ui, sans-serif",
+      "button": "\"Elms Sans\", ui-sans-serif, system-ui, sans-serif"
+    },
+    "cssVars": {
+      "--swiper-theme-color": "#007aff"
+    },
+    "logo": {
+      "type": "img",
+      "src": "https://beadekertravel.respect-solutions.com/_nuxt/logo-dark.D3oaDuok.png"
+    }
+  },
+  "logo": "/respect-website/cases/baedeker/logo.png"
+}

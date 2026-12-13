@@ -1,0 +1,49 @@
+{
+  "social": [],
+  "brand": {
+    "system": [
+      {
+        "src": "/respect-website/cases/baedeker/drive/system-01.webp",
+        "width": 1600,
+        "height": 1132
+      },
+      {
+        "src": "/respect-website/cases/baedeker/drive/system-02.webp",
+        "width": 1600,
+        "height": 1132
+      },
+      {
+        "src": "/respect-website/cases/baedeker/drive/system-03.webp",
+        "width": 1600,
+        "height": 1132
+      },
+      {
+        "src": "/respect-website/cases/baedeker/drive/system-04.webp",
+        "width": 1600,
+        "height": 1132
+      },
+      {
+        "src": "/respect-website/cases/baedeker/drive/system-05.webp",
+        "width": 1600,
+        "height": 1132
+      }
+    ],
+    "applications": [
+      {
+        "src": "/respect-website/cases/baedeker/drive/app-01.webp",
+        "width": 1174,
+        "height": 497
+      },
+      {
+        "src": "/respect-website/cases/baedeker/drive/app-02.webp",
+        "width": 887,
+        "height": 888
+      }
+    ],
+    "logo": {
+      "src": "/respect-website/cases/baedeker/drive/logo.webp",
+      "width": 231,
+      "height": 164
+    }
+  }
+}
