@@ -672,4 +672,60 @@
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
+<url>
+<loc>https://respect-solutions.com/en/work/othaim-market/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://respect-solutions.com/en/work/othaim-market/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://respect-solutions.com/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/othaim-market/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://respect-solutions.com/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/othaim-market/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://respect-solutions.com/en/work/othaim-market/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://respect-solutions.com/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/othaim-market/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://respect-solutions.com/en/work/alku5/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://respect-solutions.com/en/work/alku5/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://respect-solutions.com/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/alku5/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://respect-solutions.com/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/alku5/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://respect-solutions.com/en/work/alku5/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://respect-solutions.com/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/alku5/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://respect-solutions.com/en/work/trendy/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://respect-solutions.com/en/work/trendy/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://respect-solutions.com/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/trendy/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://respect-solutions.com/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/trendy/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://respect-solutions.com/en/work/trendy/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://respect-solutions.com/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/trendy/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://respect-solutions.com/en/work/sad-fund/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://respect-solutions.com/en/work/sad-fund/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://respect-solutions.com/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/sad-fund/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://respect-solutions.com/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/sad-fund/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://respect-solutions.com/en/work/sad-fund/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://respect-solutions.com/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/sad-fund/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
 </urlset>
