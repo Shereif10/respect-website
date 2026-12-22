@@ -365,20 +365,6 @@
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://shereif10.github.io/respect-website/en/work/ac-medical-center/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://shereif10.github.io/respect-website/en/work/ac-medical-center/" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/ac-medical-center/" />
-<changefreq>monthly</changefreq>
-<priority>0.7</priority>
-</url>
-<url>
-<loc>https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/ac-medical-center/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://shereif10.github.io/respect-website/en/work/ac-medical-center/" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/ac-medical-center/" />
-<changefreq>monthly</changefreq>
-<priority>0.7</priority>
-</url>
-<url>
 <loc>https://shereif10.github.io/respect-website/en/work/essences-parfums/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://shereif10.github.io/respect-website/en/work/essences-parfums/" />
 <xhtml:link rel="alternate" hreflang="ar" href="https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/essences-parfums/" />
@@ -725,6 +711,34 @@
 <loc>https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/sad-fund/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://shereif10.github.io/respect-website/en/work/sad-fund/" />
 <xhtml:link rel="alternate" hreflang="ar" href="https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/sad-fund/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://shereif10.github.io/respect-website/en/work/bank-masr/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://shereif10.github.io/respect-website/en/work/bank-masr/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/bank-masr/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/bank-masr/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://shereif10.github.io/respect-website/en/work/bank-masr/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/bank-masr/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://shereif10.github.io/respect-website/en/work/khamsina-math/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://shereif10.github.io/respect-website/en/work/khamsina-math/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/khamsina-math/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/khamsina-math/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://shereif10.github.io/respect-website/en/work/khamsina-math/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://shereif10.github.io/respect-website/ar/%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%86%D8%A7/khamsina-math/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
